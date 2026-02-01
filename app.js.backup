@@ -1,0 +1,1035 @@
+#!/usr/bin/env node
+
+const https = require('https');
+const http = require('http');
+const fs = require('fs/promises');
+const fsSync = require('fs');
+const readline = require('readline');
+const path = require('path');
+const { URL } = require('url');
+
+// Configuration
+const CONFIG = {
+  concurrency: 1,
+  pageFetchConcurrency: 1,
+  requestDelay: 1000,
+  maxRetries: 5,
+  timeout: 60000,
+  downloadDir: path.join(__dirname, 'downloads'),
+  pageLimit: Number.parseInt(process.env.PAGE_LIMIT || '', 10) || null,
+  progressEvery: Number.parseInt(process.env.PROGRESS_EVERY || '', 10) || 25,
+  retryFailed: process.env.RETRY_FAILED === '1',
+  retryFailedDownloads: process.env.RETRY_FAILED_DOWNLOADS === '1',
+  downloadProgressEvery: Number.parseInt(process.env.DOWNLOAD_PROGRESS_EVERY || '', 10) || 25,
+};
+
+// Media URL patterns to extract from HTML
+const MEDIA_PATTERNS = [
+  /pbs\.twimg\.com\/media\/[^"'\s]+/g,
+  /pbs\.twimg\.com\/ext_tw_video_thumb\/[^"'\s]+/g,
+  /video\.twimg\.com\/[^"'\s]+\.mp4/g,
+  /pbs\.twimg\.com\/tweet_video_thumb\/[^"'\s]+/g,
+  /pbs\.twimg\.com\/tweet_video\/[^"'\s]+/g,
+];
+
+const WAYBACK_MEDIA_PATTERNS = [
+  /https:\/\/web\.archive\.org\/web\/\d+(?:[a-z_]+)?\/https:\/\/pbs\.twimg\.com\/media\/[^"'\s]+/g,
+  /https:\/\/web\.archive\.org\/web\/\d+(?:[a-z_]+)?\/https:\/\/pbs\.twimg\.com\/ext_tw_video_thumb\/[^"'\s]+/g,
+  /https:\/\/web\.archive\.org\/web\/\d+(?:[a-z_]+)?\/https:\/\/video\.twimg\.com\/[^"'\s]+\.mp4/g,
+  /https:\/\/web\.archive\.org\/web\/\d+(?:[a-z_]+)?\/https:\/\/pbs\.twimg\.com\/tweet_video_thumb\/[^"'\s]+/g,
+  /https:\/\/web\.archive\.org\/web\/\d+(?:[a-z_]+)?\/https:\/\/pbs\.twimg\.com\/tweet_video\/[^"'\s]+/g,
+];
+
+// File extensions for type detection
+const IMAGE_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.gif', '.webp'];
+const VIDEO_EXTENSIONS = ['.mp4', '.webm', '.mov', '.m3u8'];
+
+// Reuse connections to reduce TLS handshakes
+const HTTP_AGENT = new http.Agent({ keepAlive: true, maxSockets: 10 });
+const HTTPS_AGENT = new https.Agent({ keepAlive: true, maxSockets: 10 });
+
+
+// 分析退出原因
+function registerExitDiagnostics() {
+  let exiting = false;
+
+  process.on('unhandledRejection', (reason) => {
+    console.error('[FATAL] Unhandled promise rejection:', reason);
+    process.exitCode = 1;
+  });
+
+  process.on('uncaughtException', (error) => {
+    console.error('[FATAL] Uncaught exception:', error);
+    process.exitCode = 1;
+  });
+
+  for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) {
+    process.on(signal, () => {
+      if (exiting) return;
+      exiting = true;
+      console.error(`[FATAL] Received ${signal}, exiting...`);
+      process.exit(1);
+    });
+  }
+
+  process.on('exit', (code) => {
+    console.error(`[EXIT] code ${code}`);
+  });
+}
+
+function getProgressPath(baseDir) {
+  return path.join(baseDir, 'progress.json');
+}
+
+function getMediaListPath(baseDir) {
+  return path.join(baseDir, 'media-list.jsonl');
+}
+
+function getDownloadCursorPath(baseDir) {
+  return path.join(baseDir, 'download-cursor.json');
+}
+
+function makeRecordKey(record) {
+  return `${record.timestamp}\t${record.original}`;
+}
+
+async function loadProgress(baseDir) {
+  const progressPath = getProgressPath(baseDir);
+  try {
+    const raw = await fs.readFile(progressPath, 'utf8');
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+async function saveProgress(baseDir, progress) {
+  const progressPath = getProgressPath(baseDir);
+  const tmpPath = `${progressPath}.tmp`;
+  const payload = JSON.stringify(progress, null, 2);
+  await fs.mkdir(baseDir, { recursive: true });
+  await fs.writeFile(tmpPath, payload, 'utf8');
+  await fs.rename(tmpPath, progressPath);
+}
+
+/**
+ * Simple HTTP/HTTPS request wrapper
+ */
+function request(url, options = {}) {
+  return new Promise((resolve, reject) => {
+    const parsedUrl = new URL(url);
+    const client = parsedUrl.protocol === 'https:' ? https : http;
+
+    const reqOptions = {
+      hostname: parsedUrl.hostname,
+      port: parsedUrl.port,
+      path: parsedUrl.pathname + parsedUrl.search,
+      method: options.method || 'GET',
+      agent: parsedUrl.protocol === 'https:' ? HTTPS_AGENT : HTTP_AGENT,
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (compatible; IADownloader/1.0)',
+        ...options.headers,
+      },
+      timeout: options.timeout || CONFIG.timeout,
+    };
+
+    const req = client.request(reqOptions, (res) => {
+      // Handle redirects
+      if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
+        const redirectUrl = new URL(res.headers.location, url).href;
+        resolve(request(redirectUrl, options));
+        return;
+      }
+
+      if (options.stream) {
+        resolve({ statusCode: res.statusCode, stream: res, headers: res.headers });
+        return;
+      }
+
+      const chunks = [];
+      res.on('data', (chunk) => chunks.push(chunk));
+      res.on('end', () => {
+        const body = Buffer.concat(chunks).toString('utf8');
+        resolve({ statusCode: res.statusCode, body, headers: res.headers });
+      });
+    });
+
+    req.on('error', reject);
+    req.on('timeout', () => {
+      req.destroy();
+      reject(new Error('Request timeout'));
+    });
+
+    req.end();
+  });
+}
+
+/**
+ * Fetch archive list from CDX API
+ */
+async function fetchArchiveList(url) {
+  const cdxUrl = `https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(url)}*&output=json&fl=timestamp,original,mimetype,statuscode`;
+
+  console.log(`Fetching archive list for: ${url}`);
+
+  const response = await request(cdxUrl);
+
+  if (response.statusCode !== 200) {
+    throw new Error(`CDX API returned status ${response.statusCode}`);
+  }
+
+  const data = JSON.parse(response.body);
+
+  // First row is header
+  if (data.length <= 1) {
+    return [];
+  }
+
+  const headers = data[0];
+  const records = data.slice(1).map(row => {
+    const record = {};
+    headers.forEach((header, index) => {
+      record[header] = row[index];
+    });
+    return record;
+  });
+
+  console.log(`Found ${records.length} archive records`);
+  return records;
+}
+
+/**
+ * Extract media URLs from archived page HTML
+ */
+function extractMediaUrls(html, timestamp) {
+  const mediaUrls = new Set();
+
+  for (const pattern of MEDIA_PATTERNS) {
+    // Reset lastIndex for global regex
+    pattern.lastIndex = 0;
+    const matches = html.match(pattern) || [];
+    for (const match of matches) {
+      // Clean up the URL (remove trailing characters like ')' or ';')
+      let cleanUrl = match.replace(/[)';\]]+$/, '');
+      // Normalize to https
+      if (!cleanUrl.startsWith('http')) {
+        cleanUrl = 'https://' + cleanUrl;
+      }
+      mediaUrls.add(cleanUrl);
+    }
+  }
+
+  for (const pattern of WAYBACK_MEDIA_PATTERNS) {
+    pattern.lastIndex = 0;
+    const matches = html.match(pattern) || [];
+    for (const match of matches) {
+      let cleanUrl = match.replace(/[)';\]]+$/, '');
+      if (!cleanUrl.startsWith('http')) {
+        cleanUrl = 'https://' + cleanUrl;
+      }
+      mediaUrls.add(cleanUrl);
+    }
+  }
+
+  return Array.from(mediaUrls).map(url => buildMediaRecord(url, timestamp));
+}
+
+function isRecordJson(record) {
+  const mime = record && typeof record.mimetype === 'string' ? record.mimetype : '';
+  return mime.includes('application/json');
+}
+
+function extractTweetImageUrlsFromHtml(html, timestamp) {
+  if (typeof html !== 'string') return [];
+  const mediaUrls = new Set();
+
+  const contentMatch = html.match(/<div[^>]+class=["'][^"']*tweet-content[^"']*["'][^>]*>([\s\S]*?)<\/div>/i);
+  const scopedHtml = contentMatch ? contentMatch[1] : null;
+
+  const tagRegex = /<(img|div)[^>]+class=["'][^"']*(tweet-image|tweet-img)[^"']*["'][^>]*>/gi;
+  const collectMatches = (scope) => {
+    tagRegex.lastIndex = 0;
+    let match;
+    while ((match = tagRegex.exec(scope)) !== null) {
+      const tag = match[0];
+      const srcMatch = tag.match(/src=["']([^"']+)["']/i)
+        || tag.match(/data-src=["']([^"']+)["']/i);
+      if (srcMatch && srcMatch[1]) {
+        mediaUrls.add(srcMatch[1]);
+      }
+    }
+  };
+
+  if (scopedHtml) {
+    collectMatches(scopedHtml);
+  }
+  if (mediaUrls.size === 0) {
+    collectMatches(html);
+  }
+
+  return Array.from(mediaUrls).map(url => {
+    // 如果URL已经是archiveUrl格式，直接使用
+    if (url.startsWith('https://web.archive.org/web/')) {
+      // 从archiveUrl中提取original URL
+      const match = url.match(/https:\/\/web\.archive\.org\/web\/\d+(?:[a-z_]+)?\/(https?:\/\/.+)$/);
+      const original = match ? match[1] : url;
+      return {
+        original: original,
+        timestamp: timestamp,
+        archiveUrl: url,
+      };
+    }
+    // 否则通过buildMediaRecord构建
+    return buildMediaRecord(url, timestamp);
+  });
+}
+
+function normalizeWaybackUrl(url) {
+  if (typeof url !== 'string') return { original: url, archiveUrl: null };
+  if (!url.startsWith('http')) return { original: url, archiveUrl: null };
+  if (!url.startsWith('https://web.archive.org/web/')) {
+    return { original: url, archiveUrl: null };
+  }
+
+  const match = url.match(/https:\/\/web\.archive\.org\/web\/(\d+)([a-z_]+)?\/(https?:\/\/.+)$/);
+  if (!match) {
+    return { original: url, archiveUrl: url };
+  }
+
+  const modifier = match[2] || '';
+  let inner = match[3];
+  try {
+    inner = decodeURIComponent(inner);
+  } catch {
+    // Keep original if decode fails
+  }
+  const hasRawModifier = modifier.includes('if_')
+    || modifier.includes('im_')
+    || modifier.includes('id_')
+    || modifier.includes('raw');
+  return { original: inner, archiveUrl: hasRawModifier ? url : null };
+}
+
+function buildMediaRecord(url, timestamp) {
+  const { original, archiveUrl } = normalizeWaybackUrl(url);
+  return {
+    original: original,
+    timestamp: timestamp,
+    archiveUrl: archiveUrl || `https://web.archive.org/web/${timestamp}if_/${original}`,
+  };
+}
+
+/**
+ * Fetch an archived page and extract media URLs
+ * html格式目前没问题
+ * json格式要做调整
+ */
+async function fetchPageAndExtractMedia(record) {
+  const archiveUrl = isRecordJson(record)
+    ? `https://web.archive.org/web/${record.timestamp}if_/${record.original}`
+    : `https://web.archive.org/web/${record.timestamp}/${record.original}`;
+
+  for (let attempt = 1; attempt <= CONFIG.maxRetries; attempt++) {
+    try {
+      const response = await request(archiveUrl);
+      if (response.statusCode !== 200) {
+        return { mediaUrls: [], failed: true };
+      }
+      if (isRecordJson(record)) {
+        const htmlMedia = extractTweetImageUrlsFromHtml(response.body, record.timestamp);
+        if (htmlMedia.length > 0) {
+          return { mediaUrls: htmlMedia, failed: false };
+        }
+        return { mediaUrls: extractMediaUrls(response.body, record.timestamp), failed: false };
+      }
+      return { mediaUrls: extractMediaUrls(response.body, record.timestamp), failed: false };
+    } catch (error) {
+      if (attempt === CONFIG.maxRetries) {
+        console.log(`  [WARN] Failed to fetch ${record.original}: ${error.message}`);
+        return { mediaUrls: [], failed: true };
+      }
+      console.log(`  [RETRY ${attempt}/${CONFIG.maxRetries}] ${record.original}: ${error.message}`);
+      await sleep(2000 * attempt);
+    }
+  }
+}
+
+/**
+ * Determine media type from URL
+ */
+function getMediaType(url) {
+  const ext = path.extname(new URL(url).pathname).toLowerCase();
+  if (IMAGE_EXTENSIONS.includes(ext)) return 'images';
+  if (VIDEO_EXTENSIONS.includes(ext)) return 'videos';
+  // Default to images for URLs without clear extension
+  if (url.includes('/media/') || url.includes('_thumb/')) return 'images';
+  return 'images';
+}
+
+/**
+ * Sanitize filename
+ */
+function sanitizeFilename(filename) {
+  return filename
+    .replace(/[<>:"/\\|?*]/g, '_')
+    .replace(/\s+/g, '_')
+    .replace(/_+/g, '_')
+    .substring(0, 200);
+}
+
+/**
+ * Detect transient network errors that benefit from longer backoff
+ */
+function isTransientNetworkError(error) {
+  if (!error) return false;
+  if (error.code) {
+    return [
+      'ECONNRESET',
+      'ETIMEDOUT',
+      'EPIPE',
+      'ENOTFOUND',
+      'EAI_AGAIN',
+    ].includes(error.code);
+  }
+  return /TLS|socket|hang up|timeout/i.test(error.message || '');
+}
+
+function extractTimestampFromArchiveUrl(archiveUrl) {
+  if (!archiveUrl || typeof archiveUrl !== 'string') return null;
+  const match = archiveUrl.match(/\/web\/(\d{1,14})/);
+  return match ? match[1] : null;
+}
+
+/**
+ * Generate save path for a file
+ */
+function getSavePath(record, baseDir) {
+  const url = new URL(record.original);
+  let filename = path.basename(url.pathname);
+
+  // Add query params to filename if present (often contains actual filename)
+  if (url.search) {
+    const params = new URLSearchParams(url.search);
+    const name = params.get('name') || params.get('filename');
+    if (name) {
+      filename = name;
+    }
+  }
+
+  // Ensure extension based on URL patterns
+  if (!path.extname(filename)) {
+    if (record.original.includes('/media/') || record.original.includes('_thumb/')) {
+      filename += '.jpg';
+    } else if (record.original.includes('.mp4')) {
+      filename += '.mp4';
+    }
+  }
+
+  const type = getMediaType(record.original);
+  const timestamp = record.timestamp || extractTimestampFromArchiveUrl(record.archiveUrl) || 'unknown';
+  const safeFilename = sanitizeFilename(`${timestamp}_${filename}`);
+  return path.join(baseDir, type, safeFilename);
+}
+
+/**
+ * Download a single file with retries
+ */
+async function downloadFile(archiveUrl, savePath, retries = CONFIG.maxRetries) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      const response = await request(archiveUrl, { stream: true });
+
+      if (response.statusCode === 429) {
+        // Rate limited - exponential backoff
+        const delay = Math.pow(2, attempt) * 1000;
+        console.log(`Rate limited, waiting ${delay}ms before retry...`);
+        await sleep(delay);
+        continue;
+      }
+
+      if (response.statusCode === 404) {
+        console.log(`  [SKIP] 404 Not Found: ${path.basename(savePath)}`);
+        return false;
+      }
+
+      if (response.statusCode !== 200) {
+        throw new Error(`HTTP ${response.statusCode}`);
+      }
+
+      // Ensure directory exists
+      await fs.mkdir(path.dirname(savePath), { recursive: true });
+
+      // Stream to file
+      const writeStream = fsSync.createWriteStream(savePath);
+
+      const success = await new Promise((resolve, reject) => {
+        response.stream.pipe(writeStream);
+        response.stream.on('error', reject);
+        writeStream.on('error', reject);
+        writeStream.on('finish', () => {
+          console.log(`  [OK] ${path.basename(savePath)}`);
+          resolve(true);
+        });
+      });
+      return success;
+    } catch (error) {
+      if (attempt === retries) {
+        console.log(`  [FAIL] ${path.basename(savePath)}: ${error.message}`);
+        return false;
+      }
+      console.log(`  [RETRY ${attempt}/${retries}] ${path.basename(savePath)}: ${error.message}`);
+      const backoff = isTransientNetworkError(error)
+        ? Math.pow(2, attempt) * 1000
+        : 1000 * attempt;
+      await sleep(backoff);
+    }
+  }
+  return false;
+}
+
+/**
+ * Sleep helper
+ */
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+/**
+ * Render a simple progress bar in the terminal
+ */
+function renderProgress(label, current, total, startTime) {
+  if (!process.stdout.isTTY) {
+    return;
+  }
+  const width = 30;
+  const ratio = total > 0 ? current / total : 0;
+  const filled = Math.round(ratio * width);
+  const bar = '#'.repeat(filled) + '-'.repeat(width - filled);
+  const percent = (ratio * 100).toFixed(1);
+  const elapsedSeconds = (Date.now() - startTime) / 1000;
+  const rate = elapsedSeconds > 0 ? (current / elapsedSeconds).toFixed(1) : '0.0';
+  const line = `${label} [${bar}] ${current}/${total} ${percent}% ${rate}/s`;
+
+  readline.clearLine(process.stdout, 0);
+  readline.cursorTo(process.stdout, 0);
+  process.stdout.write(line);
+}
+
+function finalizeProgressLine() {
+  if (process.stdout.isTTY) {
+    process.stdout.write('\n');
+  }
+}
+
+/**
+ * Process download queue with concurrency control
+ */
+async function processQueue(items, baseDir) {
+  console.log(`\nDownloading ${items.length} media files...`);
+
+  let completed = 0;
+  let failed = 0;
+  const failedUrls = [];
+  const startedAt = Date.now();
+  renderProgress('Downloading', 0, items.length, startedAt);
+
+  async function handleRecord(record) {
+    if (!record || typeof record.original !== 'string') {
+      throw new Error('Invalid download record');
+    }
+
+    const savePath = getSavePath(record, baseDir);
+
+    // Check if file already exists
+    try {
+      await fs.access(savePath);
+      console.log(`  [EXISTS] ${path.basename(savePath)}`);
+      completed++;
+      renderProgress('Downloading', completed + failed, items.length, startedAt);
+      return;
+    } catch {
+      // File doesn't exist, proceed with download
+    }
+
+    const success = await downloadFile(record.archiveUrl, savePath);
+    if (success) {
+      completed++;
+    } else {
+      failed++;
+      failedUrls.push(`${record.original}\t${record.archiveUrl}`);
+    }
+    renderProgress('Downloading', completed + failed, items.length, startedAt);
+
+    // Delay between requests
+    await sleep(CONFIG.requestDelay);
+  }
+
+  if (CONFIG.concurrency <= 1) {
+    for (let currentIndex = 0; currentIndex < items.length; currentIndex++) {
+      const record = items[currentIndex];
+      try {
+        await handleRecord(record);
+      } catch (error) {
+        console.error(`  [WARN] Download error for ${record && record.original ? record.original : 'unknown'}: ${error.message}`);
+      }
+    }
+    finalizeProgressLine();
+    const total = completed + failed;
+    const successRate = total > 0 ? ((completed / total) * 100).toFixed(2) : '0.00';
+    console.log(`\nDownload complete: ${completed} succeeded, ${failed} failed`);
+    console.log(`Success rate: ${successRate}%`);
+    return { completed, failed, failedUrls };
+  }
+
+  let index = 0;
+  const workers = [];
+
+  for (let i = 0; i < CONFIG.concurrency; i++) {
+    workers.push((async () => {
+      while (index < items.length) {
+        let record;
+        try {
+          const currentIndex = index++;
+          record = items[currentIndex];
+        } catch (error) {
+          console.error('[FATAL] Failed to read download queue item:', error);
+          throw error;
+        }
+
+        try {
+          await handleRecord(record);
+        } catch (error) {
+          console.error(`  [WARN] Download error for ${record && record.original ? record.original : 'unknown'}: ${error.message}`);
+        }
+      }
+    })());
+  }
+
+  await Promise.all(workers);
+  finalizeProgressLine();
+
+  const total = completed + failed;
+  const successRate = total > 0 ? ((completed / total) * 100).toFixed(2) : '0.00';
+  console.log(`\nDownload complete: ${completed} succeeded, ${failed} failed`);
+  console.log(`Success rate: ${successRate}%`);
+  return { completed, failed, failedUrls };
+}
+
+async function writeMediaList(mediaList, listPath) {
+  const tmpPath = `${listPath}.tmp`;
+  const lines = mediaList.map(item => JSON.stringify(item));
+  await fs.mkdir(path.dirname(listPath), { recursive: true });
+  await fs.writeFile(tmpPath, lines.join('\n') + '\n', 'utf8');
+  await fs.rename(tmpPath, listPath);
+}
+
+async function loadDownloadCursor(baseDir) {
+  const cursorPath = getDownloadCursorPath(baseDir);
+  try {
+    const raw = await fs.readFile(cursorPath, 'utf8');
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+async function loadFailedDownloads(filePath) {
+  try {
+    const raw = await fs.readFile(filePath, 'utf8');
+    const records = [];
+    let invalid = 0;
+    const lines = raw.split(/\r?\n/);
+    for (const line of lines) {
+      if (!line) continue;
+      const parts = line.split('\t');
+      if (parts.length < 2 || !parts[0] || !parts[1]) {
+        invalid++;
+        continue;
+      }
+      const original = parts[0].trim();
+      const archiveUrl = parts[1].trim();
+      if (!original || !archiveUrl) {
+        invalid++;
+        continue;
+      }
+      const timestamp = extractTimestampFromArchiveUrl(archiveUrl);
+      records.push({ original, archiveUrl, timestamp });
+    }
+    return { records, invalid, missing: false };
+  } catch (error) {
+    if (error && error.code === 'ENOENT') {
+      return { records: [], invalid: 0, missing: true };
+    }
+    throw error;
+  }
+}
+
+async function saveDownloadCursor(baseDir, cursor) {
+  const cursorPath = getDownloadCursorPath(baseDir);
+  const tmpPath = `${cursorPath}.tmp`;
+  const payload = JSON.stringify(cursor, null, 2);
+  await fs.mkdir(baseDir, { recursive: true });
+  await fs.writeFile(tmpPath, payload, 'utf8');
+  await fs.rename(tmpPath, cursorPath);
+}
+
+async function countLines(filePath) {
+  return new Promise((resolve, reject) => {
+    let count = 0;
+    const stream = fsSync.createReadStream(filePath);
+    stream.on('data', (buffer) => {
+      for (let i = 0; i < buffer.length; i++) {
+        if (buffer[i] === 10) count += 1;
+      }
+    });
+    stream.on('error', reject);
+    stream.on('end', () => resolve(count));
+  });
+}
+
+async function downloadFromMediaList(baseDir, listPath) {
+  if (!fsSync.existsSync(listPath)) {
+    throw new Error(`Media list not found: ${listPath}`);
+  }
+
+  const totalLines = await countLines(listPath);
+  const existingCursor = await loadDownloadCursor(baseDir);
+  const cursor = existingCursor || { version: 1, index: 0 };
+  let index = cursor.index || 0;
+  let completed = 0;
+  let failed = 0;
+  const failedUrls = [];
+  const startedAt = Date.now();
+
+  console.log(`\nDownloading ${totalLines} media files from list...`);
+  if (existingCursor) {
+    console.log(`Resuming download cursor: ${getDownloadCursorPath(baseDir)}`);
+    console.log(`Already processed lines: ${index}`);
+  }
+
+  renderProgress('Downloading', index, totalLines, startedAt);
+
+  const stream = fsSync.createReadStream(listPath, { encoding: 'utf8' });
+  const rl = readline.createInterface({ input: stream, crlfDelay: Infinity });
+
+  let currentLine = 0;
+  let sinceLastSave = 0;
+
+  for await (const line of rl) {
+    if (!line) {
+      currentLine++;
+      continue;
+    }
+
+    if (currentLine < index) {
+      currentLine++;
+      continue;
+    }
+
+    let record;
+    try {
+      record = JSON.parse(line);
+    } catch (error) {
+      console.error(`  [WARN] Bad JSON at line ${currentLine + 1}: ${error.message}`);
+      failed++;
+      currentLine++;
+      cursor.index = currentLine;
+      sinceLastSave++;
+      if (sinceLastSave >= CONFIG.downloadProgressEvery) {
+        await saveDownloadCursor(baseDir, cursor);
+        sinceLastSave = 0;
+      }
+      renderProgress('Downloading', cursor.index, totalLines, startedAt);
+      continue;
+    }
+
+    const savePath = getSavePath(record, baseDir);
+    let skipFailed = false;
+    if (!CONFIG.retryFailedDownloads && fsSync.existsSync(savePath) === false) {
+      // Only skip based on cursor; no extra failed tracking by default.
+      skipFailed = false;
+    }
+
+    try {
+      if (skipFailed) {
+        failed++;
+      } else {
+        const success = await downloadFile(record.archiveUrl, savePath);
+        if (success) {
+          completed++;
+        } else {
+          failed++;
+          failedUrls.push(`${record.original}\t${record.archiveUrl}`);
+        }
+      }
+    } catch (error) {
+      console.error(`  [WARN] Download error at line ${currentLine + 1}: ${error.message}`);
+      failed++;
+      if (record && record.original && record.archiveUrl) {
+        failedUrls.push(`${record.original}\t${record.archiveUrl}`);
+      }
+    }
+
+    currentLine++;
+    cursor.index = currentLine;
+    sinceLastSave++;
+    if (sinceLastSave >= CONFIG.downloadProgressEvery) {
+      await saveDownloadCursor(baseDir, cursor);
+      sinceLastSave = 0;
+    }
+    renderProgress('Downloading', cursor.index, totalLines, startedAt);
+
+    await sleep(CONFIG.requestDelay);
+  }
+
+  await saveDownloadCursor(baseDir, cursor);
+  finalizeProgressLine();
+
+  const total = completed + failed;
+  const successRate = total > 0 ? ((completed / total) * 100).toFixed(2) : '0.00';
+  console.log(`\nDownload complete: ${completed} succeeded, ${failed} failed`);
+  console.log(`Success rate: ${successRate}%`);
+  return { completed, failed, failedUrls };
+}
+
+/**
+ * Extract username from URL
+ */
+function extractUsername(url) {
+  try {
+    const parsed = new URL(url);
+    const pathParts = parsed.pathname.split('/').filter(Boolean);
+    return pathParts[0] || 'unknown';
+  } catch {
+    return 'unknown';
+  }
+}
+
+/**
+ * Main function
+ */
+async function main() {
+  registerExitDiagnostics();
+  const args = process.argv.slice(2);
+
+  if (args.length === 0) {
+    console.log('Usage: node ia-downloader.js <url>');
+    console.log('Example: node ia-downloader.js "https://twitter.com/username"');
+    console.log('Optional flags: --extract (only build media list), --download (only download from list), --retry-failed-downloads (retry failed-downloads.txt)');
+    process.exit(1);
+  }
+
+  const extractOnly = args.includes('--extract');
+  const downloadOnly = args.includes('--download');
+  const retryFailedDownloadsOnly = args.includes('--retry-failed-downloads');
+  const urlArg = args.find(arg => !arg.startsWith('--'));
+  if (!urlArg) {
+    console.log('Missing URL argument.');
+    process.exit(1);
+  }
+
+  // 处理下载路径
+  // 拿到网页处理进度和已提取的媒体url
+  const targetUrl = urlArg;
+  const username = extractUsername(targetUrl);
+  const baseDir = path.join(CONFIG.downloadDir, username);
+  const progressPath = getProgressPath(baseDir);
+  const mediaListPath = getMediaListPath(baseDir);
+
+  console.log(`\n=== Internet Archive Media Downloader ===`);
+  console.log(`Target URL: ${targetUrl}`);
+  console.log(`Username: ${username}`);
+  console.log(`Download directory: ${baseDir}`);
+  console.log('');
+
+  try {
+    if (retryFailedDownloadsOnly) {
+      const failedPath = path.join(baseDir, 'failed-downloads.txt');
+      const { records, invalid, missing } = await loadFailedDownloads(failedPath);
+      if (missing) {
+        console.log(`failed-downloads.txt not found: ${failedPath}`);
+        process.exit(1);
+      }
+      if (invalid > 0) {
+        console.log(`Skipped ${invalid} invalid lines in failed-downloads.txt`);
+      }
+      if (records.length === 0) {
+        console.log(`No failed downloads found in: ${failedPath}`);
+        process.exit(0);
+      }
+
+      await fs.mkdir(path.join(baseDir, 'images'), { recursive: true });
+      await fs.mkdir(path.join(baseDir, 'videos'), { recursive: true });
+
+      const { failedUrls } = await processQueue(records, baseDir);
+      if (failedUrls.length > 0) {
+        await fs.writeFile(failedPath, failedUrls.join('\n') + '\n', 'utf8');
+        console.log(`Failed URLs saved to: ${failedPath}`);
+      } else {
+        try {
+          await fs.unlink(failedPath);
+          console.log(`All failed downloads recovered; removed: ${failedPath}`);
+        } catch {
+          // Ignore unlink errors
+        }
+      }
+
+      console.log('\n=== Retry Failed Downloads Complete ===');
+      console.log(`Files saved to: ${baseDir}`);
+      process.exit(0);
+    }
+
+    if (!downloadOnly) {
+      // 第一阶段：拿到 archive records 包括已处理的 records
+      const records = await fetchArchiveList(targetUrl);
+
+      if (records.length === 0) {
+        console.log('No archive records found for this URL.');
+        process.exit(0);
+      }
+
+      let tweetPages = records;
+
+      if (CONFIG.pageLimit && tweetPages.length > CONFIG.pageLimit) {
+        console.log(`Limiting to first ${CONFIG.pageLimit} tweet pages for this run`);
+        tweetPages = tweetPages.slice(0, CONFIG.pageLimit);
+      }
+
+      if (tweetPages.length === 0) {
+        console.log('No tweet pages found in the archive.');
+        process.exit(0);
+      }
+
+      const existingProgress = await loadProgress(baseDir);
+      const progress = existingProgress || {
+        version: 1,
+        targetUrl,
+        username,
+        processedPages: [],
+        failedPages: [],
+        mediaMap: {},
+      };
+
+      const processedSet = new Set(progress.processedPages || []);
+      const failedSet = new Set(progress.failedPages || []);
+      const mediaMap = new Map(
+        Object.values(progress.mediaMap || {}).map(item => [item.original, item])
+      );
+
+      if (existingProgress) {
+        console.log(`Resuming from progress file: ${progressPath}`);
+        console.log(`Already processed pages: ${processedSet.size}`);
+        console.log(`Known media files: ${mediaMap.size}`);
+        if (CONFIG.retryFailed && failedSet.size > 0) {
+          console.log(`Retrying failed pages: ${failedSet.size}`);
+        }
+        console.log('');
+      }
+
+      // 第二阶段： 根据已经拿到的 archive records，提取对应的 media url
+      console.log(`\nFetching ${tweetPages.length} archived pages to extract media URLs...`);
+      let fetchedCount = 0;
+      const pagesStartedAt = Date.now();
+      renderProgress('Fetching pages', 0, tweetPages.length, pagesStartedAt);
+
+      // Process pages with concurrency control
+      const pageQueue = [...tweetPages];
+      let pageIndex = 0;
+      let sinceLastSave = 0;
+
+      const pageWorkers = [];
+      for (let i = 0; i < CONFIG.pageFetchConcurrency; i++) {
+        pageWorkers.push((async () => {
+          while (pageIndex < pageQueue.length) {
+            const currentIndex = pageIndex++;
+            const record = pageQueue[currentIndex];
+            const recordKey = makeRecordKey(record);
+            const isFailed = failedSet.has(recordKey);
+            const shouldSkip = processedSet.has(recordKey) && (!CONFIG.retryFailed || !isFailed);
+
+            if (shouldSkip) {
+              fetchedCount++;
+              renderProgress('Fetching pages', fetchedCount, tweetPages.length, pagesStartedAt);
+              await sleep(50);
+              continue;
+            }
+
+            // 提取 media url
+            const result = await fetchPageAndExtractMedia(record);
+            for (const media of result.mediaUrls) {
+              if (!mediaMap.has(media.original)) {
+                mediaMap.set(media.original, media);
+              }
+            }
+            if (result.failed) {
+              failedSet.add(recordKey);
+            } else {
+              failedSet.delete(recordKey);
+            }
+            processedSet.add(recordKey);
+            fetchedCount++;
+            renderProgress('Fetching pages', fetchedCount, tweetPages.length, pagesStartedAt);
+            await sleep(500); // Small delay between page fetches
+
+            sinceLastSave++;
+            if (sinceLastSave >= CONFIG.progressEvery) {
+              progress.processedPages = Array.from(processedSet);
+              progress.failedPages = Array.from(failedSet);
+              progress.mediaMap = Object.fromEntries(mediaMap.entries());
+              await saveProgress(baseDir, progress);
+              sinceLastSave = 0;
+            }
+          }
+        })());
+      }
+      await Promise.all(pageWorkers);
+      finalizeProgressLine();
+
+      progress.processedPages = Array.from(processedSet);
+      progress.failedPages = Array.from(failedSet);
+      progress.mediaMap = Object.fromEntries(mediaMap.entries());
+      await saveProgress(baseDir, progress);
+
+      const mediaList = Array.from(mediaMap.values());
+      console.log(`\nFound ${mediaList.length} unique media files`);
+
+      if (mediaList.length === 0) {
+        console.log('No media files found in archived tweets.');
+        process.exit(0);
+      }
+
+      await writeMediaList(mediaList, mediaListPath);
+      console.log(`Media list saved to: ${mediaListPath}`);
+    }
+
+    if (extractOnly) {
+      console.log('\n=== Extraction Complete ===');
+      process.exit(0);
+    }
+
+    // Create download directories
+    await fs.mkdir(path.join(baseDir, 'images'), { recursive: true });
+    await fs.mkdir(path.join(baseDir, 'videos'), { recursive: true });
+
+    // Phase 3: Download media files from list
+    const { failedUrls } = await downloadFromMediaList(baseDir, mediaListPath);
+    if (failedUrls.length > 0) {
+      const failedPath = path.join(baseDir, 'failed-downloads.txt');
+      await fs.writeFile(failedPath, failedUrls.join('\n') + '\n', 'utf8');
+      console.log(`Failed URLs saved to: ${failedPath}`);
+    }
+
+    console.log('\n=== Download Complete ===');
+    console.log(`Files saved to: ${baseDir}`);
+
+  } catch (error) {
+    console.error(`Error: ${error.message}`);
+    process.exit(1);
+  }
+}
+
+main();

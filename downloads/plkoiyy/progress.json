@@ -1,0 +1,1401 @@
+{
+  "version": 1,
+  "targetUrl": "http://twitter.com/plkoiyy",
+  "username": "plkoiyy",
+  "processedPages": [
+    "20240806133850\thttps://twitter.com/plkoiyy/status/1820816808397644169",
+    "20240807053832\thttps://twitter.com/plkoiyy/status/1821058321258037585",
+    "20240807071942\thttps://twitter.com/plkoiyy/status/1821083780935032904",
+    "20240807075230\thttps://twitter.com/plkoiyy/status/1821092034981355864",
+    "20240807093239\thttps://twitter.com/plkoiyy/status/1821117241162920404",
+    "20240807134606\thttps://twitter.com/plkoiyy/status/1821181021716672862",
+    "20240807163408\thttps://twitter.com/plkoiyy/status/1821223311411736652",
+    "20240807192501\thttps://twitter.com/plkoiyy/status/1821266315065356622",
+    "20240807200705\thttps://twitter.com/plkoiyy/status/1821276902616973548",
+    "20240808065631\thttps://twitter.com/plkoiyy/status/1821440337992437936",
+    "20240808110534\thttps://twitter.com/plkoiyy/status/1821503010788569318",
+    "20240808134250\thttps://twitter.com/plkoiyy/status/1821542590732513616",
+    "20240808142042\thttps://twitter.com/plkoiyy/status/1821552119692034461",
+    "20240809045028\thttps://twitter.com/plkoiyy/status/1821771001853522281",
+    "20240809134728\thttps://twitter.com/plkoiyy/status/1821906140822958328",
+    "20240811080651\thttps://twitter.com/plkoiyy/status/1822545199673086209",
+    "20240813202917\thttps://twitter.com/plkoiyy/status/1823456814807310753",
+    "20240814194300\thttps://twitter.com/plkoiyy/status/1823807555409416318",
+    "20240815175751\thttps://twitter.com/plkoiyy/status/1824143482883314110",
+    "20240815182042\thttps://twitter.com/plkoiyy/status/1824149233261506804",
+    "20240818215223\thttps://twitter.com/plkoiyy/status/1825289668864454683",
+    "20240821123703\thttps://twitter.com/plkoiyy/status/1826237078293880983",
+    "20240821195024\thttps://twitter.com/plkoiyy/status/1826346134090273159",
+    "20240822160252\thttps://twitter.com/plkoiyy/status/1826651260222931128",
+    "20240822173212\thttps://twitter.com/plkoiyy/status/1826673740580880683",
+    "20240827002748\thttps://twitter.com/plkoiyy/status/1828227882038239334",
+    "20240827002807\thttps://twitter.com/plkoiyy/status/1828227963009265997",
+    "20240828032749\thttps://twitter.com/plkoiyy/status/1828635573868994811",
+    "20240901134304\thttps://twitter.com/plkoiyy/status/1830239955022729411",
+    "20240901155354\thttps://twitter.com/plkoiyy/status/1830272883169566960",
+    "20240902000614\thttps://twitter.com/plkoiyy/status/1830396781756371351",
+    "20240902024812\thttps://twitter.com/plkoiyy/status/1830437539817378032",
+    "20240902113313\thttps://twitter.com/plkoiyy/status/1830569664910709230",
+    "20240903032456\thttps://twitter.com/plkoiyy/status/1830809172323291210",
+    "20240903041736\thttps://twitter.com/plkoiyy/status/1830822427779326125",
+    "20240903125848\thttps://twitter.com/plkoiyy/status/1830953591202615531",
+    "20240903230444\thttps://twitter.com/plkoiyy/status/1831106079159394416",
+    "20240904060030\thttps://twitter.com/plkoiyy/status/1831210710724124914",
+    "20240904063324\thttps://twitter.com/plkoiyy/status/1831218991840600205",
+    "20240906115605\thttps://twitter.com/plkoiyy/status/1832024973546008594",
+    "20240906115622\thttps://twitter.com/plkoiyy/status/1832025044601667881",
+    "20240909134622\thttps://twitter.com/plkoiyy/status/1833139890177147060",
+    "20240910115654\thttps://twitter.com/plkoiyy/status/1833474727958184390",
+    "20240911150220\thttps://twitter.com/plkoiyy/status/1833883782904189400",
+    "20240912140010\thttps://twitter.com/plkoiyy/status/1834230524736668094",
+    "20240912141413\thttps://twitter.com/plkoiyy/status/1834234062564622392",
+    "20240913135756\thttps://twitter.com/plkoiyy/status/1834592351844700437",
+    "20240915111052\thttps://twitter.com/plkoiyy/status/1835275083478380836",
+    "20240918130400\thttps://twitter.com/plkoiyy/status/1836390720317591609",
+    "20240918140824\thttps://twitter.com/plkoiyy/status/1836406926634041853",
+    "20240918171637\thttps://twitter.com/plkoiyy/status/1836454292498329735",
+    "20240919144552\thttps://twitter.com/plkoiyy/status/1836778741948928251",
+    "20240919151426\thttps://twitter.com/plkoiyy/status/1836785931921277387",
+    "20240919162250\thttps://twitter.com/plkoiyy/status/1836803145617318282",
+    "20240919181117\thttps://twitter.com/plkoiyy/status/1836830438729601060",
+    "20240920002024\thttps://twitter.com/plkoiyy/status/1836923328310956509",
+    "20240920175934\thttps://twitter.com/plkoiyy/status/1837189877684732185",
+    "20240920200702\thttps://twitter.com/plkoiyy/status/1837221954702692706",
+    "20240921122242\thttps://twitter.com/plkoiyy/status/1837467487530610889",
+    "20240921135440\thttps://twitter.com/plkoiyy/status/1837490631335436318",
+    "20240921135507\thttps://twitter.com/plkoiyy/status/1837490746351669684",
+    "20240921152311\thttps://twitter.com/plkoiyy/status/1837512910526206448",
+    "20240922173656\thttps://twitter.com/plkoiyy/status/1837908957664629095",
+    "20240923145531\thttps://twitter.com/plkoiyy/status/1838230721892397284",
+    "20240926063106\thttps://twitter.com/plkoiyy/status/1839190946929586566",
+    "20240926063436\thttps://twitter.com/plkoiyy/status/1839191827897004038",
+    "20240927090325\thttps://twitter.com/plkoiyy/status/1839591663921967409",
+    "20240927090626\thttps://twitter.com/plkoiyy/status/1839592424148209958",
+    "20240928081652\thttps://twitter.com/plkoiyy/status/1839942336794726895",
+    "20240928143736\thttps://twitter.com/plkoiyy/status/1840038151982858631",
+    "20240928143809\thttps://twitter.com/plkoiyy/status/1840038291829338306",
+    "20240928152227\thttps://twitter.com/plkoiyy/status/1840049438661980607",
+    "20240929171023\thttps://twitter.com/plkoiyy/status/1840438991537270813",
+    "20240929172702\thttps://twitter.com/plkoiyy/status/1840443177976930760",
+    "20240929172855\thttps://twitter.com/plkoiyy/status/1840443654781173970",
+    "20241001062009\thttps://twitter.com/plkoiyy/status/1841000130503459230",
+    "20241001063842\thttps://twitter.com/plkoiyy/status/1841004798205968766",
+    "20241002184227\thttps://twitter.com/plkoiyy/status/1841549322300912074",
+    "20241003112644\thttps://twitter.com/plkoiyy/status/1841802057923408228",
+    "20241003112701\thttps://twitter.com/plkoiyy/status/1841802129847222661",
+    "20241003152506\thttps://twitter.com/plkoiyy/status/1841862047472222717",
+    "20241003180244\thttps://twitter.com/plkoiyy/status/1841901715605618982",
+    "20241004070026\thttps://twitter.com/plkoiyy/status/1842097429560361063",
+    "20241004195752\thttps://twitter.com/plkoiyy/status/1842293078700511248",
+    "20241005160053\thttps://twitter.com/plkoiyy/status/1842595827732353059",
+    "20241005185005\thttps://twitter.com/plkoiyy/status/1842638405332836423",
+    "20241005185829\thttps://twitter.com/plkoiyy/status/1842640519882846489",
+    "20241005185841\thttps://twitter.com/plkoiyy/status/1842640573527994846",
+    "20241007131901\thttps://twitter.com/plkoiyy/status/1843279868429279674",
+    "20241008123850\thttps://twitter.com/plkoiyy/status/1843632140740927810",
+    "20241008124342\thttps://twitter.com/plkoiyy/status/1843633368694698165",
+    "20241008135622\thttps://twitter.com/plkoiyy/status/1843651654819950774",
+    "20241008164520\thttps://twitter.com/plkoiyy/status/1843694177328242852",
+    "20241008164711\thttps://twitter.com/plkoiyy/status/1843694641692205346",
+    "20241008171928\thttps://twitter.com/plkoiyy/status/1843702765597716892",
+    "20241008194604\thttps://twitter.com/plkoiyy/status/1843739660205629590",
+    "20241020181500\thttps://twitter.com/plkoiyy/status/1848065395166699908",
+    "20241021155901\thttps://twitter.com/plkoiyy/status/1848393564516229124",
+    "20241028154713\thttps://twitter.com/plkoiyy/status/1850927307898437733",
+    "20241030133402\thttps://twitter.com/plkoiyy/status/1851618565528735880",
+    "20241031185550\thttps://twitter.com/plkoiyy/status/1852061936772616575",
+    "20241101134227\thttps://twitter.com/plkoiyy/status/1852345460968882255",
+    "20241102174757\thttps://twitter.com/plkoiyy/status/1852769630429003916",
+    "20241103092759\thttps://twitter.com/plkoiyy/status/1853006199949504760",
+    "20241103093114\thttps://twitter.com/plkoiyy/status/1853007017238987070",
+    "20241105164857\thttps://twitter.com/plkoiyy/status/1853841946525229445",
+    "20241106184755\thttps://twitter.com/plkoiyy/status/1854234271764164805",
+    "20241107194643\thttps://twitter.com/plkoiyy/status/1854611459827024207",
+    "20241110130807\thttps://twitter.com/plkoiyy/status/1855598312071606617",
+    "20241110160602\thttps://twitter.com/plkoiyy/status/1855643086560575826",
+    "20241110181326\thttps://twitter.com/plkoiyy/status/1855675149149966476",
+    "20241110181431\thttps://twitter.com/plkoiyy/status/1855675419217051971",
+    "20241110182748\thttps://twitter.com/plkoiyy/status/1855678764023448028",
+    "20241112052611\thttps://twitter.com/plkoiyy/status/1856206838007771448",
+    "20241112175956\thttps://twitter.com/plkoiyy/status/1856396524340818213",
+    "20241112193724\thttps://twitter.com/plkoiyy/status/1856421055038189993",
+    "20241113101957\thttps://twitter.com/plkoiyy/status/1856643153547411573",
+    "20241114092619\thttps://twitter.com/plkoiyy/status/1856992045396832652",
+    "20241114123202\thttps://twitter.com/plkoiyy/status/1857038783402627288",
+    "20241114134815\thttps://twitter.com/plkoiyy/status/1857057961002062199",
+    "20241114181744\thttps://twitter.com/plkoiyy/status/1857125779269898370",
+    "20241114182035\thttps://twitter.com/plkoiyy/status/1857126499712921765",
+    "20241115034717\thttps://twitter.com/plkoiyy/status/1857269111090204945",
+    "20241116064929\thttps://twitter.com/plkoiyy/status/1857677351028666757",
+    "20241116142935\thttps://twitter.com/plkoiyy/status/1857793138833695034",
+    "20241116143033\thttps://twitter.com/plkoiyy/status/1857793384632692916",
+    "20241118121823\thttps://twitter.com/plkoiyy/status/1858484897972994370",
+    "20241119051150\thttps://twitter.com/plkoiyy/status/1858739941955842301",
+    "20241119052432\thttps://twitter.com/plkoiyy/status/1858743136325177793",
+    "20241119161038\thttps://twitter.com/plkoiyy/status/1858905733762609396",
+    "20241119161051\thttps://twitter.com/plkoiyy/status/1858905789332942989",
+    "20241122053207\thttps://twitter.com/plkoiyy/status/1859832211853410462",
+    "20241122091915\thttps://twitter.com/plkoiyy/status/1859889368703582422",
+    "20241122112731\thttps://twitter.com/plkoiyy/status/1859921650235666549",
+    "20241123141502\thttps://twitter.com/plkoiyy/status/1860326192299278484",
+    "20241124074718\thttps://twitter.com/plkoiyy/status/1860591003968975078",
+    "20241124152159\thttps://twitter.com/plkoiyy/status/1860705430999318855",
+    "20241125141806\thttps://twitter.com/plkoiyy/status/1861051741065601335",
+    "20241126180545\thttps://twitter.com/plkoiyy/status/1861471420003557706",
+    "20241128164330\thttps://twitter.com/plkoiyy/status/1862175496878137665",
+    "20241129165045\thttps://twitter.com/plkoiyy/status/1862539708376785005",
+    "20241202164539\thttps://twitter.com/plkoiyy/status/1863625586721411566",
+    "20241202194621\thttps://twitter.com/plkoiyy/status/1863671062078378403",
+    "20241203143958\thttps://twitter.com/plkoiyy/status/1863956348045775183",
+    "20241203150957\thttps://twitter.com/plkoiyy/status/1863963893682536569",
+    "20241203165209\thttps://twitter.com/plkoiyy/status/1863989612924064114",
+    "20241203180625\thttps://twitter.com/plkoiyy/status/1864008301303968085",
+    "20241203192130\thttps://twitter.com/plkoiyy/status/1864027196219863058",
+    "20241204133537\thttps://twitter.com/plkoiyy/status/1864302541280096497",
+    "20241204155436\thttps://twitter.com/plkoiyy/status/1864337517853724901",
+    "20241204155744\thttps://twitter.com/plkoiyy/status/1864338306898759897",
+    "20241206072216\thttps://twitter.com/plkoiyy/status/1864933358071115837",
+    "20241207120541\thttps://twitter.com/plkoiyy/status/1865367072882253876",
+    "20241208160953\thttps://twitter.com/plkoiyy/status/1865790914746257476",
+    "20241209175023\thttps://twitter.com/plkoiyy/status/1866178595888255189",
+    "20241211185805\thttps://twitter.com/plkoiyy/status/1866920406462119952",
+    "20241211190412\thttps://twitter.com/plkoiyy/status/1866921944983208076",
+    "20241215125129\thttps://twitter.com/plkoiyy/status/1868277702807244982",
+    "20241216124154\thttps://twitter.com/plkoiyy/status/1868637678893441423",
+    "20241216124255\thttps://twitter.com/plkoiyy/status/1868637933789741217",
+    "20241219104621\thttps://twitter.com/plkoiyy/status/1869695762659188836",
+    "20241219104713\thttps://twitter.com/plkoiyy/status/1869695978397479201",
+    "20241220163910\thttps://twitter.com/plkoiyy/status/1870146939762946384",
+    "20241220182416\thttps://twitter.com/plkoiyy/status/1870173388142244078",
+    "20241221200713\thttps://twitter.com/plkoiyy/status/1870561685825847471",
+    "20241229171039\thttps://twitter.com/plkoiyy/status/1873416354554138829",
+    "20250108143010\thttps://twitter.com/plkoiyy/status/1876999843559645417",
+    "20250109150010\thttps://twitter.com/plkoiyy/status/1877369783940739180",
+    "20250110075853\thttps://twitter.com/plkoiyy/status/1877626148542362063",
+    "20250117090929\thttps://twitter.com/plkoiyy/status/1880180631059222704",
+    "20250122111952\thttps://twitter.com/plkoiyy/status/1882025385451548960",
+    "20250129173038\thttps://twitter.com/plkoiyy/status/1884655406385160552",
+    "20250129175915\thttps://twitter.com/plkoiyy/status/1884662606352572778",
+    "20250129182539\thttps://twitter.com/plkoiyy/status/1884669249471603105",
+    "20250130131459\thttps://twitter.com/plkoiyy/status/1884953458589237267",
+    "20250202195139\thttps://twitter.com/plkoiyy/status/1886140445841080425",
+    "20250205214812\thttps://twitter.com/plkoiyy/status/1887256937357844955",
+    "20250206150051\thttps://twitter.com/plkoiyy/status/1887516812272935338",
+    "20250207055315\thttps://twitter.com/plkoiyy/status/1887741393290076279",
+    "20250211073027\thttps://twitter.com/plkoiyy/status/1889215405807579478",
+    "20250211215328\thttps://twitter.com/plkoiyy/status/1889432593193640432",
+    "20250213193814\thttps://twitter.com/plkoiyy/status/1890123335767560593",
+    "20250215150402\thttps://twitter.com/plkoiyy/status/1890779107929055542",
+    "20250215150907\thttps://twitter.com/plkoiyy/status/1890780386969473533",
+    "20250216155627\thttps://twitter.com/plkoiyy/status/1891154682883522873",
+    "20250220071258\thttps://twitter.com/plkoiyy/status/1892472495707427090",
+    "20250227151156\thttps://twitter.com/plkoiyy/status/1895129749217034513",
+    "20250228092114\thttps://twitter.com/plkoiyy/status/1895403877807349973",
+    "20250228092131\thttps://twitter.com/plkoiyy/status/1895403950624702654",
+    "20250311083436\thttps://twitter.com/plkoiyy/status/1899378408766976435",
+    "20250326151423\thttps://twitter.com/plkoiyy/status/1904914838696141032",
+    "20250327193625\thttps://twitter.com/plkoiyy/status/1905343169648361814",
+    "20250402162215\thttps://twitter.com/plkoiyy/status/1907468632743096389",
+    "20250403091423\thttps://twitter.com/plkoiyy/status/1907723341542412435",
+    "20250415202353\thttps://twitter.com/plkoiyy/status/1912240483319132396",
+    "20250416102413\thttps://twitter.com/plkoiyy/status/1912451960571326888",
+    "20250416102723\thttps://twitter.com/plkoiyy/status/1912452758646788601",
+    "20250416121618\thttps://twitter.com/plkoiyy/status/1912480164459819414",
+    "20250417090759\thttps://twitter.com/plkoiyy/status/1912795164034371916",
+    "20250420163227\thttps://twitter.com/plkoiyy/status/1913994179879076189",
+    "20250421165504\thttps://twitter.com/plkoiyy/status/1914362258895065401",
+    "20250422111027\thttps://twitter.com/plkoiyy/status/1914637920239280260",
+    "20250422112452\thttps://twitter.com/plkoiyy/status/1914641548693910002",
+    "20250422113118\thttps://twitter.com/plkoiyy/status/1914643167586213971",
+    "20250425084840\thttps://twitter.com/plkoiyy/status/1915689403625988296",
+    "20250425141914\thttps://twitter.com/plkoiyy/status/1915772593266983039",
+    "20250425142211\thttps://twitter.com/plkoiyy/status/1915773336216568243",
+    "20250425154401\thttps://twitter.com/plkoiyy/status/1915793929171333400",
+    "20250426095435\thttps://twitter.com/plkoiyy/status/1916068382153314625",
+    "20250427114506\thttps://twitter.com/plkoiyy/status/1916458580041253276",
+    "20250427133837\thttps://twitter.com/plkoiyy/status/1916487146552303760",
+    "20250430081255\thttps://twitter.com/plkoiyy/status/1917492347690181002",
+    "20250430094443\thttps://twitter.com/plkoiyy/status/1917515450185048528",
+    "20250502181242\thttps://twitter.com/plkoiyy/status/1918368063273271687",
+    "20250504095819\thttps://twitter.com/plkoiyy/status/1918968424748708014",
+    "20250509121554\thttps://twitter.com/plkoiyy/status/1920814987917856866",
+    "20250513123326\thttps://twitter.com/plkoiyy/status/1922268949263040521",
+    "20250513161754\thttps://twitter.com/plkoiyy/status/1922325439915172035",
+    "20250517142051\thttps://twitter.com/plkoiyy/status/1923745535770624308",
+    "20250519175414\thttps://twitter.com/plkoiyy/status/1924524010303586710",
+    "20250521152456\thttps://twitter.com/plkoiyy/status/1925211210875847167",
+    "20250521153539\thttps://twitter.com/plkoiyy/status/1925213909314867548",
+    "20250529114747\thttps://twitter.com/plkoiyy/status/1928055669502136685",
+    "20250601170602\thttps://twitter.com/plkoiyy/status/1929222923371393456",
+    "20250611150821\thttps://twitter.com/plkoiyy/status/1932817182981042508",
+    "20250611150832\thttps://twitter.com/plkoiyy/status/1932817231777583383",
+    "20250612183757\thttps://twitter.com/plkoiyy/status/1933232321773420855",
+    "20250612191803\thttps://twitter.com/plkoiyy/status/1933242411322650662",
+    "20250613164104\thttps://twitter.com/plkoiyy/status/1933565291818360936",
+    "20250614132553\thttps://twitter.com/plkoiyy/status/1933878561569648792",
+    "20250615195241\thttps://twitter.com/plkoiyy/status/1934338289055732065",
+    "20250617190411\thttps://twitter.com/plkoiyy/status/1935050861820199380",
+    "20250617213652\thttps://twitter.com/plkoiyy/status/1935089284576592169",
+    "20250617232733\thttps://twitter.com/plkoiyy/status/1935117140547485942",
+    "20250618164353\thttps://twitter.com/plkoiyy/status/1935377939476136334",
+    "20250619153008\thttps://twitter.com/plkoiyy/status/1935721770608398536",
+    "20250623183546\thttps://twitter.com/plkoiyy/status/1937218036676903379",
+    "20250624140852\thttps://twitter.com/plkoiyy/status/1937513256618525143",
+    "20250626180854\thttps://twitter.com/plkoiyy/status/1938298438581686517",
+    "20250627144119\thttps://twitter.com/plkoiyy/status/1938608587649257753",
+    "20250627144617\thttps://twitter.com/plkoiyy/status/1938609838558461996",
+    "20250630184620\thttps://twitter.com/plkoiyy/status/1939757413017821561",
+    "20250630200410\thttps://twitter.com/plkoiyy/status/1939776999670906959",
+    "20250701162251\thttps://twitter.com/plkoiyy/status/1940083689867866523",
+    "20250703164542\thttps://twitter.com/plkoiyy/status/1940814216015106305",
+    "20250705053100\thttps://twitter.com/plkoiyy/status/1941369198372061326",
+    "20250705053239\thttps://twitter.com/plkoiyy/status/1941369611771052229",
+    "20250705053644\thttps://twitter.com/plkoiyy/status/1941370641145618711",
+    "20250705053926\thttps://twitter.com/plkoiyy/status/1941371322539586040",
+    "20250706182518\thttps://twitter.com/plkoiyy/status/1941926445284221112",
+    "20250706183347\thttps://twitter.com/plkoiyy/status/1941928582076649635",
+    "20250707184042\thttps://twitter.com/plkoiyy/status/1942292708393115660",
+    "20250708051011\thttps://twitter.com/plkoiyy/status/1942451122633072793",
+    "20250709065640\thttps://twitter.com/plkoiyy/status/1942840308452245781",
+    "20250711183400\thttps://twitter.com/plkoiyy/status/1943740572558340184",
+    "20250711202603\thttps://twitter.com/plkoiyy/status/1943768773724713055",
+    "20250711210834\thttps://twitter.com/plkoiyy/status/1943779472270143602",
+    "20250715194738\thttps://twitter.com/plkoiyy/status/1945208655097254283",
+    "20250715194958\thttps://twitter.com/plkoiyy/status/1945209241385550332",
+    "20250715195209\thttps://twitter.com/plkoiyy/status/1945209794349961618",
+    "20250716192740\thttps://twitter.com/plkoiyy/status/1945566018069565905",
+    "20250718164013\thttps://twitter.com/plkoiyy/status/1946248655205478520",
+    "20250721204311\thttps://twitter.com/plkoiyy/status/1947396961331777669",
+    "20250723111635\thttps://twitter.com/plkoiyy/status/1947979148657648015",
+    "20250724071518\thttps://twitter.com/plkoiyy/status/1948280816145940744",
+    "20250724071804\thttps://twitter.com/plkoiyy/status/1948281512774054073",
+    "20250724073906\thttps://twitter.com/plkoiyy/status/1948286804089860241",
+    "20250724153933\thttps://twitter.com/plkoiyy/status/1948407715442856430",
+    "20250726184051\thttps://twitter.com/plkoiyy/status/1949178117521903867",
+    "20250726184508\thttps://twitter.com/plkoiyy/status/1949179193687998950",
+    "20250730195928\thttps://twitter.com/plkoiyy/status/1950647453621100932",
+    "20250802105213\thttps://twitter.com/plkoiyy/status/1951596896876916811",
+    "20250802115224\thttps://twitter.com/plkoiyy/status/1951612041707606372",
+    "20250818180105\thttps://twitter.com/plkoiyy/status/1957503029583986948",
+    "20250830182615\thttps://twitter.com/plkoiyy/status/1961858015608643945",
+    "20250901041936\thttps://twitter.com/plkoiyy/status/1962369726321201568",
+    "20250901182947\thttps://twitter.com/plkoiyy/status/1962583682490998899",
+    "20250902060829\thttps://twitter.com/plkoiyy/status/1962759514048061633",
+    "20250902062737\thttps://twitter.com/plkoiyy/status/1962764332405793263",
+    "20250902134606\thttps://twitter.com/plkoiyy/status/1962874678634250711",
+    "20250902154148\thttps://twitter.com/plkoiyy/status/1962903794603483464",
+    "20250902161527\thttps://twitter.com/plkoiyy/status/1962912265151406530",
+    "20250903165735\thttps://twitter.com/plkoiyy/status/1963285254694973712",
+    "20250903181033\thttps://twitter.com/plkoiyy/status/1963303618897236475",
+    "20250903181127\thttps://twitter.com/plkoiyy/status/1963303844273951024",
+    "20250904173357\thttps://twitter.com/plkoiyy/status/1963656795467256288",
+    "20250904175125\thttps://twitter.com/plkoiyy/status/1963661189558538259",
+    "20250907103815\thttps://twitter.com/plkoiyy/status/1964639344830144556",
+    "20250907104037\thttps://twitter.com/plkoiyy/status/1964639940190540076",
+    "20250908192820\thttps://twitter.com/plkoiyy/status/1965135132928737507",
+    "20250908192946\thttps://twitter.com/plkoiyy/status/1965135492326064530",
+    "20250910130535\thttps://twitter.com/plkoiyy/status/1965763586502127997",
+    "20250910141247\thttps://twitter.com/plkoiyy/status/1965780494676791710",
+    "20250910151909\thttps://twitter.com/plkoiyy/status/1965797198169530697",
+    "20250910175155\thttps://twitter.com/plkoiyy/status/1965835643130720273",
+    "20250910180141\thttps://twitter.com/plkoiyy/status/1965838100544053340",
+    "20250910192526\thttps://twitter.com/plkoiyy/status/1965859177357889703",
+    "20250911045134\thttps://twitter.com/plkoiyy/status/1966001650449166487",
+    "20250911111740\thttps://twitter.com/plkoiyy/status/1966098813850104211",
+    "20250911130910\thttps://twitter.com/plkoiyy/status/1966126876621234361",
+    "20250911150626\thttps://twitter.com/plkoiyy/status/1966156386485809281",
+    "20250911174830\thttps://twitter.com/plkoiyy/status/1966197170077577548",
+    "20250912071535\thttps://twitter.com/plkoiyy/status/1966400280846831763",
+    "20250912110022\thttps://twitter.com/plkoiyy/status/1966456850259538136",
+    "20250912182245\thttps://twitter.com/plkoiyy/status/1966568180253683817",
+    "20250913143424\thttps://twitter.com/plkoiyy/status/1966873100915798312",
+    "20250913143707\thttps://twitter.com/plkoiyy/status/1966873782066573798",
+    "20250914062318\thttps://twitter.com/plkoiyy/status/1967111899230990525",
+    "20250915074939\thttps://twitter.com/plkoiyy/status/1967496015713611981",
+    "20250916061031\thttps://twitter.com/plkoiyy/status/1967833458409083066",
+    "20250916204437\thttps://twitter.com/plkoiyy/status/1968053433400983983",
+    "20250918143129\thttps://twitter.com/plkoiyy/status/1968684306315772385",
+    "20250919181811\thttps://twitter.com/plkoiyy/status/1969103744030650583",
+    "20250922220821\thttps://twitter.com/plkoiyy/status/1970248831603482939",
+    "20250928200341\thttps://twitter.com/plkoiyy/status/1972391786900492336",
+    "20250930144250\thttps://twitter.com/plkoiyy/status/1973035818194547059",
+    "20251001190211\thttps://twitter.com/plkoiyy/status/1973463473813336522",
+    "20251002121127\thttps://twitter.com/plkoiyy/status/1973722497196712177",
+    "20251002163052\thttps://twitter.com/plkoiyy/status/1973787778598248741",
+    "20251003175624\thttps://twitter.com/plkoiyy/status/1974171693934637371",
+    "20251003175901\thttps://twitter.com/plkoiyy/status/1974172349936382186",
+    "20251003175955\thttps://twitter.com/plkoiyy/status/1974172576550412436",
+    "20251003191209\thttps://twitter.com/plkoiyy/status/1974190755905482809",
+    "20251003191236\thttps://twitter.com/plkoiyy/status/1974190867905954259",
+    "20251004123622\thttps://twitter.com/plkoiyy/status/1974453543026438154",
+    "20251004154453\thttps://twitter.com/plkoiyy/status/1974500984488620421",
+    "20251004160418\thttps://twitter.com/plkoiyy/status/1974505870009737534",
+    "20251004160456\thttps://twitter.com/plkoiyy/status/1974506028516667854",
+    "20251004160802\thttps://twitter.com/plkoiyy/status/1974506808086782147",
+    "20251006061637\thttps://twitter.com/plkoiyy/status/1975082750274343066",
+    "20251006061728\thttps://twitter.com/plkoiyy/status/1975082962824872212",
+    "20251010131402\thttps://twitter.com/plkoiyy/status/1976637346973106243",
+    "20251011041335\thttps://twitter.com/plkoiyy/status/1976863726478540918",
+    "20251011061906\thttps://twitter.com/plkoiyy/status/1976895316218798464",
+    "20251012064652\thttps://twitter.com/plkoiyy/status/1977264689060233564",
+    "20251013122933\thttps://twitter.com/plkoiyy/status/1977713315787743708",
+    "20251013205321\thttps://twitter.com/plkoiyy/status/1977840103335891355",
+    "20251014213809\thttps://twitter.com/plkoiyy/status/1978213762290143276",
+    "20251014214044\thttps://twitter.com/plkoiyy/status/1978214415615844393",
+    "20251014215515\thttps://twitter.com/plkoiyy/status/1978218069366366337",
+    "20251017142555\thttps://twitter.com/plkoiyy/status/1979192152547823987",
+    "20251017190705\thttps://twitter.com/plkoiyy/status/1979262911400022061",
+    "20251017191234\thttps://twitter.com/plkoiyy/status/1979264289585402200",
+    "20251017191646\thttps://twitter.com/plkoiyy/status/1979265345564405945",
+    "20251018181354\thttps://twitter.com/plkoiyy/status/1979611913974882336",
+    "20251020174929\thttps://twitter.com/plkoiyy/status/1980330544388026855",
+    "20251021024028\thttps://twitter.com/plkoiyy/status/1980464173470609589",
+    "20251022070858\thttps://twitter.com/plkoiyy/status/1980894128499216822",
+    "20251023152156\thttps://twitter.com/plkoiyy/status/1981380576071610470",
+    "20251023152855\thttps://twitter.com/plkoiyy/status/1981382334898458755",
+    "20251023162308\thttps://twitter.com/plkoiyy/status/1981395979900526642",
+    "20251023162930\thttps://twitter.com/plkoiyy/status/1981397581084446756",
+    "20251023180953\thttps://twitter.com/plkoiyy/status/1981422841682936004",
+    "20251024121519\thttps://twitter.com/plkoiyy/status/1981696002638987768",
+    "20251026100052\thttps://twitter.com/plkoiyy/status/1982386940092862924",
+    "20251027090707\thttps://twitter.com/plkoiyy/status/1982735804423372893",
+    "20251029104305\thttps://twitter.com/plkoiyy/status/1983484729359028330",
+    "20251029104602\thttps://twitter.com/plkoiyy/status/1983485473269113285",
+    "20251030174747\thttps://twitter.com/plkoiyy/status/1983953998131687818",
+    "20251031000059\thttps://twitter.com/plkoiyy/status/1984047916458373315",
+    "20251031164811\thttps://twitter.com/plkoiyy/status/1984301384749973765",
+    "20251102170108\thttps://twitter.com/plkoiyy/status/1985029419459887486",
+    "20251102170737\thttps://twitter.com/plkoiyy/status/1985031050855354377",
+    "20251103114849\thttps://twitter.com/plkoiyy/status/1985313210933924024",
+    "20251103133232\thttps://twitter.com/plkoiyy/status/1985339310300856571",
+    "20251105150131\thttps://twitter.com/plkoiyy/status/1986086482009059537",
+    "20251105155746\thttps://twitter.com/plkoiyy/status/1986100635826315478",
+    "20251106223009\thttps://twitter.com/plkoiyy/status/1986561770128089554",
+    "20251110205031\thttps://twitter.com/plkoiyy/status/1987986247403614596",
+    "20251110212837\thttps://twitter.com/plkoiyy/status/1987995836496949624",
+    "20251110223426\thttps://twitter.com/plkoiyy/status/1988012401795756246",
+    "20251112184156\thttps://twitter.com/plkoiyy/status/1988678666579243051",
+    "20251112185614\thttps://twitter.com/plkoiyy/status/1988682264205820189",
+    "20251112185827\thttps://twitter.com/plkoiyy/status/1988682821255475542",
+    "20251112194613\thttps://twitter.com/plkoiyy/status/1988694844836048989",
+    "20251113050821\thttps://twitter.com/plkoiyy/status/1988836306906923297",
+    "20251114181521\thttps://twitter.com/plkoiyy/status/1989396752794005882",
+    "20251114181844\thttps://twitter.com/plkoiyy/status/1989397601494708424",
+    "20251117170314\thttps://twitter.com/plkoiyy/status/1990465766060404888",
+    "20251121163249\thttps://twitter.com/plkoiyy/status/1991907664696357128",
+    "20251121165245\thttps://twitter.com/plkoiyy/status/1991912680404496571",
+    "20251123052359\thttps://twitter.com/plkoiyy/status/1992464120059502766",
+    "20251123090752\thttps://twitter.com/plkoiyy/status/1992520462233190663",
+    "20251123090838\thttps://twitter.com/plkoiyy/status/1992520656546840593",
+    "20251123140458\thttps://twitter.com/plkoiyy/status/1992595233406959858",
+    "20251123145138\thttps://twitter.com/plkoiyy/status/1992606975390314622",
+    "20251123151229\thttps://twitter.com/plkoiyy/status/1992612223488008565",
+    "20251123172105\thttps://twitter.com/plkoiyy/status/1992644588029567481",
+    "20251124194326\thttps://twitter.com/plkoiyy/status/1993042797709213807",
+    "20251126183549\thttps://twitter.com/plkoiyy/status/1993750557652353175",
+    "20251128135421\thttps://twitter.com/plkoiyy/status/1994404499860193421",
+    "20251130143007\thttps://twitter.com/plkoiyy/status/1995138276974608586",
+    "20251130191715\thttps://twitter.com/plkoiyy/status/1995210537358291095",
+    "20251201081423\thttps://twitter.com/plkoiyy/status/1995406105380614245",
+    "20251202124226\thttps://twitter.com/plkoiyy/status/1995835950178693292",
+    "20251202124340\thttps://twitter.com/plkoiyy/status/1995836260855021602",
+    "20251202124430\thttps://twitter.com/plkoiyy/status/1995836472218603862",
+    "20251202162746\thttps://twitter.com/plkoiyy/status/1995892657646977445",
+    "20251203155754\thttps://twitter.com/plkoiyy/status/1996247532486472022",
+    "20251203181245\thttps://twitter.com/plkoiyy/status/1996281468537168166",
+    "20251204193647\thttps://twitter.com/plkoiyy/status/1996665003710247175",
+    "20251205131638\thttps://twitter.com/plkoiyy/status/1996931722848673876",
+    "20251205131841\thttps://twitter.com/plkoiyy/status/1996932239700140336",
+    "20251205135354\thttps://twitter.com/plkoiyy/status/1996941102570750149",
+    "20251206044039\thttps://twitter.com/plkoiyy/status/1997164257415516202",
+    "20251206204549\thttps://twitter.com/plkoiyy/status/1997407150231187793",
+    "20251206205558\thttps://twitter.com/plkoiyy/status/1997409703752831327",
+    "20251207131221\thttps://twitter.com/plkoiyy/status/1997655420647669845",
+    "20251214071400\thttps://twitter.com/plkoiyy/status/2000101953981022220",
+    "20251215141108\thttps://twitter.com/plkoiyy/status/2000569315440111875",
+    "20251215160704\thttps://twitter.com/plkoiyy/status/2000598490817470509",
+    "20251218173437\thttps://twitter.com/plkoiyy/status/2001707688817041542",
+    "20251218174042\thttps://twitter.com/plkoiyy/status/2001709218550939698",
+    "20251222184514\thttps://twitter.com/plkoiyy/status/2003175009876111708",
+    "20251227233317\thttps://twitter.com/plkoiyy/status/2005059441356648454",
+    "20251228001020\thttps://twitter.com/plkoiyy/status/2005068765072163302",
+    "20251228001026\thttps://twitter.com/plkoiyy/status/2005068788061053009",
+    "20251228001031\thttps://twitter.com/plkoiyy/status/2005068812740436292",
+    "20251228061841\thttps://twitter.com/plkoiyy/status/2005161461702857160",
+    "20251228105511\thttps://twitter.com/plkoiyy/status/2005231047680893009",
+    "20251228105932\thttps://twitter.com/plkoiyy/status/2005232142968918438",
+    "20251228181140\thttps://twitter.com/plkoiyy/status/2005340890441843018",
+    "20251228221902\thttps://twitter.com/plkoiyy/status/2005403144008941820",
+    "20251229185457\thttps://twitter.com/plkoiyy/status/2005714170399052039",
+    "20251231164011\thttps://twitter.com/plkoiyy/status/2006405033223663951",
+    "20251231175416\thttps://twitter.com/plkoiyy/status/2006423675302781432",
+    "20260104165743\thttps://twitter.com/plkoiyy/status/2007858997945352498",
+    "20260105075617\thttps://twitter.com/plkoiyy/status/2008085128925618547",
+    "20260105201307\thttps://twitter.com/plkoiyy/status/2008270559885607024",
+    "20260105223955\thttps://twitter.com/plkoiyy/status/2008307502820323557",
+    "20260107112715\thttps://twitter.com/plkoiyy/status/2008862994420342861",
+    "20260110182834\thttps://twitter.com/plkoiyy/status/2010056186058739992",
+    "20260110183130\thttps://twitter.com/plkoiyy/status/2010056926420418786",
+    "20260110184511\thttps://twitter.com/plkoiyy/status/2010060369755287681",
+    "20260113210216\thttps://twitter.com/plkoiyy/status/2011182031640920570",
+    "20260121122229\thttps://twitter.com/plkoiyy/status/2013950323807973447"
+  ],
+  "failedPages": [
+    "20240906115622\thttps://twitter.com/plkoiyy/status/1832025044601667881",
+    "20240921152311\thttps://twitter.com/plkoiyy/status/1837512910526206448",
+    "20240927090626\thttps://twitter.com/plkoiyy/status/1839592424148209958",
+    "20240928143809\thttps://twitter.com/plkoiyy/status/1840038291829338306",
+    "20240929172855\thttps://twitter.com/plkoiyy/status/1840443654781173970",
+    "20241005185829\thttps://twitter.com/plkoiyy/status/1842640519882846489",
+    "20241005185841\thttps://twitter.com/plkoiyy/status/1842640573527994846",
+    "20241110181431\thttps://twitter.com/plkoiyy/status/1855675419217051971",
+    "20241116143033\thttps://twitter.com/plkoiyy/status/1857793384632692916",
+    "20241119161051\thttps://twitter.com/plkoiyy/status/1858905789332942989",
+    "20241219104713\thttps://twitter.com/plkoiyy/status/1869695978397479201",
+    "20250206150051\thttps://twitter.com/plkoiyy/status/1887516812272935338",
+    "20250228092131\thttps://twitter.com/plkoiyy/status/1895403950624702654",
+    "20250425142211\thttps://twitter.com/plkoiyy/status/1915773336216568243",
+    "20250627144617\thttps://twitter.com/plkoiyy/status/1938609838558461996",
+    "20250907104037\thttps://twitter.com/plkoiyy/status/1964639940190540076",
+    "20250910180141\thttps://twitter.com/plkoiyy/status/1965838100544053340",
+    "20250911111740\thttps://twitter.com/plkoiyy/status/1966098813850104211",
+    "20250912071535\thttps://twitter.com/plkoiyy/status/1966400280846831763",
+    "20251003175901\thttps://twitter.com/plkoiyy/status/1974172349936382186",
+    "20251003175955\thttps://twitter.com/plkoiyy/status/1974172576550412436",
+    "20251004160802\thttps://twitter.com/plkoiyy/status/1974506808086782147",
+    "20251112185827\thttps://twitter.com/plkoiyy/status/1988682821255475542",
+    "20251121165245\thttps://twitter.com/plkoiyy/status/1991912680404496571",
+    "20251202124430\thttps://twitter.com/plkoiyy/status/1995836472218603862",
+    "20251202162746\thttps://twitter.com/plkoiyy/status/1995892657646977445",
+    "20251205131841\thttps://twitter.com/plkoiyy/status/1996932239700140336",
+    "20251205135354\thttps://twitter.com/plkoiyy/status/1996941102570750149",
+    "20251206205558\thttps://twitter.com/plkoiyy/status/1997409703752831327"
+  ],
+  "mediaMap": {
+    "https://pbs.twimg.com/media/GUWy4hQXMAAFp3d?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUWy4hQXMAAFp3d?name=orig&format=jpg",
+      "timestamp": "20240807053832",
+      "archiveUrl": "https://web.archive.org/web/20240807053832im_/https://pbs.twimg.com/media/GUWy4hQXMAAFp3d?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GUXRjLBaQAAPD-3?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUXRjLBaQAAPD-3?name=orig&format=jpg",
+      "timestamp": "20240807075230",
+      "archiveUrl": "https://web.archive.org/web/20240807075230im_/https://pbs.twimg.com/media/GUXRjLBaQAAPD-3?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GUZI8XVaMAAJqn6?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUZI8XVaMAAJqn6?name=orig&format=jpg",
+      "timestamp": "20240807163408",
+      "archiveUrl": "https://web.archive.org/web/20240807163408im_/https://pbs.twimg.com/media/GUZI8XVaMAAJqn6?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GUZI8XWa8AIahLd?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUZI8XWa8AIahLd?name=orig&format=jpg",
+      "timestamp": "20240807163408",
+      "archiveUrl": "https://web.archive.org/web/20240807163408im_/https://pbs.twimg.com/media/GUZI8XWa8AIahLd?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GUZ5r5dbEAAjuQW?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUZ5r5dbEAAjuQW?name=orig&format=jpg",
+      "timestamp": "20240807200705",
+      "archiveUrl": "https://web.archive.org/web/20240807200705im_/https://pbs.twimg.com/media/GUZ5r5dbEAAjuQW?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GUZ5r53X0AACuZw?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUZ5r53X0AACuZw?name=orig&format=jpg",
+      "timestamp": "20240807200705",
+      "archiveUrl": "https://web.archive.org/web/20240807200705im_/https://pbs.twimg.com/media/GUZ5r53X0AACuZw?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GUYlgeyXgAAU4RT?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GUYlgeyXgAAU4RT?name=orig&format=jpg",
+      "timestamp": "20240808134250",
+      "archiveUrl": "https://web.archive.org/web/20240808134250im_/https://pbs.twimg.com/media/GUYlgeyXgAAU4RT?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GVCuDjaaEAAfwQ7?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GVCuDjaaEAAfwQ7?name=orig&format=jpg",
+      "timestamp": "20240815182042",
+      "archiveUrl": "https://web.archive.org/web/20240815182042im_/https://pbs.twimg.com/media/GVCuDjaaEAAfwQ7?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GVgY7skagAA5NB0?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GVgY7skagAA5NB0?name=orig&format=jpg",
+      "timestamp": "20240821123703",
+      "archiveUrl": "https://web.archive.org/web/20240821123703im_/https://pbs.twimg.com/media/GVgY7skagAA5NB0?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GVh8IE3bAAAsAHl?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GVh8IE3bAAAsAHl?name=orig&format=jpg",
+      "timestamp": "20240821195024",
+      "archiveUrl": "https://web.archive.org/web/20240821195024im_/https://pbs.twimg.com/media/GVh8IE3bAAAsAHl?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GVmRouzWcAA1JeZ?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GVmRouzWcAA1JeZ?name=orig&format=jpg",
+      "timestamp": "20240822160252",
+      "archiveUrl": "https://web.archive.org/web/20240822160252im_/https://pbs.twimg.com/media/GVmRouzWcAA1JeZ?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GVmmFNIXIAAcwJD?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GVmmFNIXIAAcwJD?name=orig&format=jpg",
+      "timestamp": "20240822173212",
+      "archiveUrl": "https://web.archive.org/web/20240822173212im_/https://pbs.twimg.com/media/GVmmFNIXIAAcwJD?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GWZve7-XgAAb2wl?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GWZve7-XgAAb2wl?name=orig&format=jpg",
+      "timestamp": "20240901155354",
+      "archiveUrl": "https://web.archive.org/web/20240901155354im_/https://pbs.twimg.com/media/GWZve7-XgAAb2wl?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GWhXPLCaoAAr9Ox?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GWhXPLCaoAAr9Ox?name=orig&format=jpg",
+      "timestamp": "20240903032456",
+      "archiveUrl": "https://web.archive.org/web/20240903032456im_/https://pbs.twimg.com/media/GWhXPLCaoAAr9Ox?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX2MhZfWEAAGgx0?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX2MhZfWEAAGgx0?name=orig&format=jpg",
+      "timestamp": "20240919144552",
+      "archiveUrl": "https://web.archive.org/web/20240919144552im_/https://pbs.twimg.com/media/GX2MhZfWEAAGgx0?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX2MhZkWMAAakaQ?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX2MhZkWMAAakaQ?name=orig&format=jpg",
+      "timestamp": "20240919144552",
+      "archiveUrl": "https://web.archive.org/web/20240919144552im_/https://pbs.twimg.com/media/GX2MhZkWMAAakaQ?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX2TEKhWsAApi8p?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX2TEKhWsAApi8p?name=orig&format=jpg",
+      "timestamp": "20240919151426",
+      "archiveUrl": "https://web.archive.org/web/20240919151426im_/https://pbs.twimg.com/media/GX2TEKhWsAApi8p?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX2TEKiWUAArIiX?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX2TEKiWUAArIiX?name=orig&format=jpg",
+      "timestamp": "20240919151426",
+      "archiveUrl": "https://web.archive.org/web/20240919151426im_/https://pbs.twimg.com/media/GX2TEKiWUAArIiX?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX2iuA4XIAU5kEv?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX2iuA4XIAU5kEv?name=orig&format=jpg",
+      "timestamp": "20240919162250",
+      "archiveUrl": "https://web.archive.org/web/20240919162250im_/https://pbs.twimg.com/media/GX2iuA4XIAU5kEv?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX2iuAFXIAcB6JP?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX2iuAFXIAcB6JP?name=orig&format=jpg",
+      "timestamp": "20240919162250",
+      "archiveUrl": "https://web.archive.org/web/20240919162250im_/https://pbs.twimg.com/media/GX2iuAFXIAcB6JP?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX8Cc2SW4AAIaXu?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX8Cc2SW4AAIaXu?name=orig&format=jpg",
+      "timestamp": "20240920175934",
+      "archiveUrl": "https://web.archive.org/web/20240920175934im_/https://pbs.twimg.com/media/GX8Cc2SW4AAIaXu?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX8Cc2NXYAAkyTw?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX8Cc2NXYAAkyTw?name=orig&format=jpg",
+      "timestamp": "20240920175934",
+      "archiveUrl": "https://web.archive.org/web/20240920175934im_/https://pbs.twimg.com/media/GX8Cc2NXYAAkyTw?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GX8Cc2NWgAATRE3?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GX8Cc2NWgAATRE3?name=orig&format=jpg",
+      "timestamp": "20240920175934",
+      "archiveUrl": "https://web.archive.org/web/20240920175934im_/https://pbs.twimg.com/media/GX8Cc2NWgAATRE3?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GYGQdDTb0AEHK8y?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GYGQdDTb0AEHK8y?name=orig&format=jpg",
+      "timestamp": "20240922173656",
+      "archiveUrl": "https://web.archive.org/web/20240922173656im_/https://pbs.twimg.com/media/GYGQdDTb0AEHK8y?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GYYfNo2WMAACxmY?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GYYfNo2WMAACxmY?name=orig&format=jpg",
+      "timestamp": "20240926063436",
+      "archiveUrl": "https://web.archive.org/web/20240926063436im_/https://pbs.twimg.com/media/GYYfNo2WMAACxmY?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GYYfNo5WQAADMie?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GYYfNo5WQAADMie?name=orig&format=jpg",
+      "timestamp": "20240926063436",
+      "archiveUrl": "https://web.archive.org/web/20240926063436im_/https://pbs.twimg.com/media/GYYfNo5WQAADMie?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GYkrNI5bcAA45RB?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GYkrNI5bcAA45RB?name=orig&format=jpg",
+      "timestamp": "20240928152227",
+      "archiveUrl": "https://web.archive.org/web/20240928152227im_/https://pbs.twimg.com/media/GYkrNI5bcAA45RB?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GYkrNI5akAA_W8V?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GYkrNI5akAA_W8V?name=orig&format=jpg",
+      "timestamp": "20240928152227",
+      "archiveUrl": "https://web.archive.org/web/20240928152227im_/https://pbs.twimg.com/media/GYkrNI5akAA_W8V?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GY-_2DpbAAEh125?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GY-_2DpbAAEh125?name=orig&format=jpg",
+      "timestamp": "20241003180244",
+      "archiveUrl": "https://web.archive.org/web/20241003180244im_/https://pbs.twimg.com/media/GY-_2DpbAAEh125?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GZEjyb0bQAA6qEV?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GZEjyb0bQAA6qEV?name=orig&format=jpg",
+      "timestamp": "20241004195752",
+      "archiveUrl": "https://web.archive.org/web/20241004195752im_/https://pbs.twimg.com/media/GZEjyb0bQAA6qEV?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GbczUF_a0AAvwPx?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GbczUF_a0AAvwPx?name=orig&format=jpg",
+      "timestamp": "20241103092759",
+      "archiveUrl": "https://web.archive.org/web/20241103092759im_/https://pbs.twimg.com/media/GbczUF_a0AAvwPx?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GcFGc2DbYAAtaA4?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GcFGc2DbYAAtaA4?name=orig&format=jpg",
+      "timestamp": "20241112052611",
+      "archiveUrl": "https://web.archive.org/web/20241112052611im_/https://pbs.twimg.com/media/GcFGc2DbYAAtaA4?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GcM-y6easAAlfIc?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GcM-y6easAAlfIc?name=orig&format=jpg",
+      "timestamp": "20241112175956",
+      "archiveUrl": "https://web.archive.org/web/20241112175956im_/https://pbs.twimg.com/media/GcM-y6easAAlfIc?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GcNVG2_asAAq_dz?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GcNVG2_asAAq_dz?name=orig&format=jpg",
+      "timestamp": "20241112193724",
+      "archiveUrl": "https://web.archive.org/web/20241112193724im_/https://pbs.twimg.com/media/GcNVG2_asAAq_dz?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GcXWC-UawAARKaF?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GcXWC-UawAARKaF?name=orig&format=jpg",
+      "timestamp": "20241114181744",
+      "archiveUrl": "https://web.archive.org/web/20241114181744im_/https://pbs.twimg.com/media/GcXWC-UawAARKaF?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GcXWs-nbMAAIoTr?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GcXWs-nbMAAIoTr?name=orig&format=jpg",
+      "timestamp": "20241114182035",
+      "archiveUrl": "https://web.archive.org/web/20241114182035im_/https://pbs.twimg.com/media/GcXWs-nbMAAIoTr?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gcg1AfDaMAAknMY?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gcg1AfDaMAAknMY?name=orig&format=jpg",
+      "timestamp": "20241116142935",
+      "archiveUrl": "https://web.archive.org/web/20241116142935im_/https://pbs.twimg.com/media/Gcg1AfDaMAAknMY?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GcuVBwgbcAM1z2F?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GcuVBwgbcAM1z2F?name=orig&format=jpg",
+      "timestamp": "20241119052432",
+      "archiveUrl": "https://web.archive.org/web/20241119052432im_/https://pbs.twimg.com/media/GcuVBwgbcAM1z2F?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gc9ziOZaAAEsvYV?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gc9ziOZaAAEsvYV?name=orig&format=jpg",
+      "timestamp": "20241122053207",
+      "archiveUrl": "https://web.archive.org/web/20241122053207im_/https://pbs.twimg.com/media/Gc9ziOZaAAEsvYV?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gc-nhPGawAAh0HH?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gc-nhPGawAAh0HH?name=orig&format=jpg",
+      "timestamp": "20241122091915",
+      "archiveUrl": "https://web.archive.org/web/20241122091915im_/https://pbs.twimg.com/media/Gc-nhPGawAAh0HH?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GdE0zqCagAQWjis?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GdE0zqCagAQWjis?name=orig&format=jpg",
+      "timestamp": "20241123141502",
+      "archiveUrl": "https://web.archive.org/web/20241123141502im_/https://pbs.twimg.com/media/GdE0zqCagAQWjis?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GdKNuM1bMAAQTVI?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GdKNuM1bMAAQTVI?name=orig&format=jpg",
+      "timestamp": "20241124152159",
+      "archiveUrl": "https://web.archive.org/web/20241124152159im_/https://pbs.twimg.com/media/GdKNuM1bMAAQTVI?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gd44qlybgAAltsJ?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gd44qlybgAAltsJ?name=orig&format=jpg",
+      "timestamp": "20241203165209",
+      "archiveUrl": "https://web.archive.org/web/20241203165209im_/https://pbs.twimg.com/media/Gd44qlybgAAltsJ?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gd44ql0bAAAZ8zx?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gd44ql0bAAAZ8zx?name=orig&format=jpg",
+      "timestamp": "20241203165209",
+      "archiveUrl": "https://web.archive.org/web/20241203165209im_/https://pbs.twimg.com/media/Gd44ql0bAAAZ8zx?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gd91ywZa8AAva1-?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gd91ywZa8AAva1-?name=orig&format=jpg",
+      "timestamp": "20241204155744",
+      "archiveUrl": "https://web.archive.org/web/20241204155744im_/https://pbs.twimg.com/media/Gd91ywZa8AAva1-?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Geef3ACbgAAFvD-?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Geef3ACbgAAFvD-?name=orig&format=jpg",
+      "timestamp": "20241211185805",
+      "archiveUrl": "https://web.archive.org/web/20241211185805im_/https://pbs.twimg.com/media/Geef3ACbgAAFvD-?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Geijm-ZXUAAmCiY?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Geijm-ZXUAAmCiY?name=orig&format=jpg",
+      "timestamp": "20241211190412",
+      "archiveUrl": "https://web.archive.org/web/20241211190412im_/https://pbs.twimg.com/media/Geijm-ZXUAAmCiY?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GgxxaFUbYAAn8rG?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GgxxaFUbYAAn8rG?name=orig&format=jpg",
+      "timestamp": "20250108143010",
+      "archiveUrl": "https://web.archive.org/web/20250108143010im_/https://pbs.twimg.com/media/GgxxaFUbYAAn8rG?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GjDiLefasAATk41?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GjDiLefasAATk41?name=orig&format=jpg",
+      "timestamp": "20250205214812",
+      "archiveUrl": "https://web.archive.org/web/20250205214812im_/https://pbs.twimg.com/media/GjDiLefasAATk41?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GjDiLe2akAANMn_?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GjDiLe2akAANMn_?name=orig&format=jpg",
+      "timestamp": "20250205214812",
+      "archiveUrl": "https://web.archive.org/web/20250205214812im_/https://pbs.twimg.com/media/GjDiLe2akAANMn_?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GjDiLefacAAVlUP?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GjDiLefacAAVlUP?name=orig&format=jpg",
+      "timestamp": "20250205214812",
+      "archiveUrl": "https://web.archive.org/web/20250205214812im_/https://pbs.twimg.com/media/GjDiLefacAAVlUP?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GjDiLelbIAEynr-?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GjDiLelbIAEynr-?name=orig&format=jpg",
+      "timestamp": "20250205214812",
+      "archiveUrl": "https://web.archive.org/web/20250205214812im_/https://pbs.twimg.com/media/GjDiLelbIAEynr-?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GjjV0l4aIAAenTW?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GjjV0l4aIAAenTW?name=orig&format=jpg",
+      "timestamp": "20250213193814",
+      "archiveUrl": "https://web.archive.org/web/20250213193814im_/https://pbs.twimg.com/media/GjjV0l4aIAAenTW?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gj1lkxzaMAA-G4g?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gj1lkxzaMAA-G4g?name=orig&format=jpg",
+      "timestamp": "20250215150402",
+      "archiveUrl": "https://web.archive.org/web/20250215150402im_/https://pbs.twimg.com/media/Gj1lkxzaMAA-G4g?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gj1lkxybMAADTem?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gj1lkxybMAADTem?name=orig&format=jpg",
+      "timestamp": "20250215150402",
+      "archiveUrl": "https://web.archive.org/web/20250215150402im_/https://pbs.twimg.com/media/Gj1lkxybMAADTem?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gj1lkx1bQAARfRq?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gj1lkx1bQAARfRq?name=orig&format=jpg",
+      "timestamp": "20250215150402",
+      "archiveUrl": "https://web.archive.org/web/20250215150402im_/https://pbs.twimg.com/media/Gj1lkx1bQAARfRq?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GktprpqXIAE5akn?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GktprpqXIAE5akn?name=orig&format=jpg",
+      "timestamp": "20250227151156",
+      "archiveUrl": "https://web.archive.org/web/20250227151156im_/https://pbs.twimg.com/media/GktprpqXIAE5akn?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gk3Txy5aAAAbIQB?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gk3Txy5aAAAbIQB?name=orig&format=jpg",
+      "timestamp": "20250228092114",
+      "archiveUrl": "https://web.archive.org/web/20250228092114im_/https://pbs.twimg.com/media/Gk3Txy5aAAAbIQB?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/ext_tw_video_thumb/1911827349630320640/pu/img/t-m6n0CfMxUAdsQg.jpg": {
+      "original": "https://pbs.twimg.com/ext_tw_video_thumb/1911827349630320640/pu/img/t-m6n0CfMxUAdsQg.jpg",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://pbs.twimg.com/ext_tw_video_thumb/1911827349630320640/pu/img/t-m6n0CfMxUAdsQg.jpg"
+    },
+    "https://pbs.twimg.com/ext_tw_video_thumb/1911827388851212288/pu/img/IgXBnsIFhKPUY3i-.jpg": {
+      "original": "https://pbs.twimg.com/ext_tw_video_thumb/1911827388851212288/pu/img/IgXBnsIFhKPUY3i-.jpg",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://pbs.twimg.com/ext_tw_video_thumb/1911827388851212288/pu/img/IgXBnsIFhKPUY3i-.jpg"
+    },
+    "https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/480x270/l7bzUowPZXDApPU5.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/480x270/l7bzUowPZXDApPU5.mp4",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/480x270/l7bzUowPZXDApPU5.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/640x360/eFjRI0_FQGW1xOD7.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/640x360/eFjRI0_FQGW1xOD7.mp4",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/640x360/eFjRI0_FQGW1xOD7.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/1280x720/ubH7XvSEG5Np9kzt.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/1280x720/ubH7XvSEG5Np9kzt.mp4",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://video.twimg.com/ext_tw_video/1911827349630320640/pu/vid/avc1/1280x720/ubH7XvSEG5Np9kzt.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/480x270/QdA57g_WEVcDWRKG.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/480x270/QdA57g_WEVcDWRKG.mp4",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/480x270/QdA57g_WEVcDWRKG.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/640x360/7JtIiZW4zeO8Y_0u.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/640x360/7JtIiZW4zeO8Y_0u.mp4",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/640x360/7JtIiZW4zeO8Y_0u.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/1280x720/yr4RpPKuCkOODf_s.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/1280x720/yr4RpPKuCkOODf_s.mp4",
+      "timestamp": "20250416102413",
+      "archiveUrl": "https://web.archive.org/web/20250416102413if_/https://video.twimg.com/ext_tw_video/1911827388851212288/pu/vid/avc1/1280x720/yr4RpPKuCkOODf_s.mp4"
+    },
+    "https://pbs.twimg.com/media/Gon0RCYX0AAsmMN?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gon0RCYX0AAsmMN?name=orig&format=jpg",
+      "timestamp": "20250416102723",
+      "archiveUrl": "https://web.archive.org/web/20250416102723im_/https://pbs.twimg.com/media/Gon0RCYX0AAsmMN?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Go-I300akAAv_PF?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Go-I300akAAv_PF?name=orig&format=jpg",
+      "timestamp": "20250420163227",
+      "archiveUrl": "https://web.archive.org/web/20250420163227im_/https://pbs.twimg.com/media/Go-I300akAAv_PF?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GpIsVnqa4AA-zqy?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GpIsVnqa4AA-zqy?name=orig&format=jpg",
+      "timestamp": "20250422112452",
+      "archiveUrl": "https://web.archive.org/web/20250422112452im_/https://pbs.twimg.com/media/GpIsVnqa4AA-zqy?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GpD1pLya8AAo1sg?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GpD1pLya8AAo1sg?name=orig&format=jpg",
+      "timestamp": "20250422112452",
+      "archiveUrl": "https://web.archive.org/web/20250422112452im_/https://pbs.twimg.com/media/GpD1pLya8AAo1sg?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GqGLm-MaAAA4Cni?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GqGLm-MaAAA4Cni?name=orig&format=jpg",
+      "timestamp": "20250504095819",
+      "archiveUrl": "https://web.archive.org/web/20250504095819im_/https://pbs.twimg.com/media/GqGLm-MaAAA4Cni?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GrJyAWqW0AAz9Pp?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GrJyAWqW0AAz9Pp?name=orig&format=jpg",
+      "timestamp": "20250517142051",
+      "archiveUrl": "https://web.archive.org/web/20250517142051im_/https://pbs.twimg.com/media/GrJyAWqW0AAz9Pp?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GrJyAhjXoAAXuvM?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GrJyAhjXoAAXuvM?name=orig&format=jpg",
+      "timestamp": "20250517142051",
+      "archiveUrl": "https://web.archive.org/web/20250517142051im_/https://pbs.twimg.com/media/GrJyAhjXoAAXuvM?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GrVIYnxbYAAfOH1?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GrVIYnxbYAAfOH1?name=orig&format=jpg",
+      "timestamp": "20250519175414",
+      "archiveUrl": "https://web.archive.org/web/20250519175414im_/https://pbs.twimg.com/media/GrVIYnxbYAAfOH1?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GsHUaSnaUAIgdo7?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GsHUaSnaUAIgdo7?name=orig&format=jpg",
+      "timestamp": "20250529114747",
+      "archiveUrl": "https://web.archive.org/web/20250529114747im_/https://pbs.twimg.com/media/GsHUaSnaUAIgdo7?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GsIiFp5bIAAMX00?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GsIiFp5bIAAMX00?name=orig&format=jpg",
+      "timestamp": "20250611150821",
+      "archiveUrl": "https://web.archive.org/web/20250611150821im_/https://pbs.twimg.com/media/GsIiFp5bIAAMX00?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GtPMMZbbEAEZo6W?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GtPMMZbbEAEZo6W?name=orig&format=jpg",
+      "timestamp": "20250612183757",
+      "archiveUrl": "https://web.archive.org/web/20250612183757im_/https://pbs.twimg.com/media/GtPMMZbbEAEZo6W?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/ext_tw_video_thumb/1933557982513803267/pu/img/47QqLyulPuQcUBrN.jpg": {
+      "original": "https://pbs.twimg.com/ext_tw_video_thumb/1933557982513803267/pu/img/47QqLyulPuQcUBrN.jpg",
+      "timestamp": "20250613164104",
+      "archiveUrl": "https://web.archive.org/web/20250613164104if_/https://pbs.twimg.com/ext_tw_video_thumb/1933557982513803267/pu/img/47QqLyulPuQcUBrN.jpg"
+    },
+    "https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/320x568/8c5rWXJWMz1PT-O1.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/320x568/8c5rWXJWMz1PT-O1.mp4",
+      "timestamp": "20250613164104",
+      "archiveUrl": "https://web.archive.org/web/20250613164104if_/https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/320x568/8c5rWXJWMz1PT-O1.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/480x852/K-Rm4aQKXiDekwQj.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/480x852/K-Rm4aQKXiDekwQj.mp4",
+      "timestamp": "20250613164104",
+      "archiveUrl": "https://web.archive.org/web/20250613164104if_/https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/480x852/K-Rm4aQKXiDekwQj.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/720x1280/cRglEZEbSR-o36he.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/720x1280/cRglEZEbSR-o36he.mp4",
+      "timestamp": "20250613164104",
+      "archiveUrl": "https://web.archive.org/web/20250613164104if_/https://video.twimg.com/ext_tw_video/1933557982513803267/pu/vid/avc1/720x1280/cRglEZEbSR-o36he.mp4"
+    },
+    "https://pbs.twimg.com/media/Gtgma5ybsAAblqT?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gtgma5ybsAAblqT?name=orig&format=jpg",
+      "timestamp": "20250615195241",
+      "archiveUrl": "https://web.archive.org/web/20250615195241im_/https://pbs.twimg.com/media/Gtgma5ybsAAblqT?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GtqugETaYAA0C5a?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GtqugETaYAA0C5a?name=orig&format=jpg",
+      "timestamp": "20250617190411",
+      "archiveUrl": "https://web.archive.org/web/20250617190411im_/https://pbs.twimg.com/media/GtqugETaYAA0C5a?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GtrRcfIaQAMnnX-?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GtrRcfIaQAMnnX-?name=orig&format=jpg",
+      "timestamp": "20250617213652",
+      "archiveUrl": "https://web.archive.org/web/20250617213652im_/https://pbs.twimg.com/media/GtrRcfIaQAMnnX-?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GtoK6acWkAA4RCT?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GtoK6acWkAA4RCT?name=orig&format=jpg",
+      "timestamp": "20250619153008",
+      "archiveUrl": "https://web.archive.org/web/20250619153008im_/https://pbs.twimg.com/media/GtoK6acWkAA4RCT?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GtoK6agXQAAkFDz?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GtoK6agXQAAkFDz?name=orig&format=jpg",
+      "timestamp": "20250619153008",
+      "archiveUrl": "https://web.archive.org/web/20250619153008im_/https://pbs.twimg.com/media/GtoK6agXQAAkFDz?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GuNuCOFbIAAVPs_?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GuNuCOFbIAAVPs_?name=orig&format=jpg",
+      "timestamp": "20250624140852",
+      "archiveUrl": "https://web.archive.org/web/20250624140852im_/https://pbs.twimg.com/media/GuNuCOFbIAAVPs_?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GuyP09AXkAAyj9T?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GuyP09AXkAAyj9T?name=orig&format=jpg",
+      "timestamp": "20250701162251",
+      "archiveUrl": "https://web.archive.org/web/20250701162251im_/https://pbs.twimg.com/media/GuyP09AXkAAyj9T?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvEg3nNaQAArEuK?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvEg3nNaQAArEuK?name=orig&format=jpg",
+      "timestamp": "20250705053100",
+      "archiveUrl": "https://web.archive.org/web/20250705053100im_/https://pbs.twimg.com/media/GvEg3nNaQAArEuK?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvEg3nQasAEZY-k?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvEg3nQasAEZY-k?name=orig&format=jpg",
+      "timestamp": "20250705053100",
+      "archiveUrl": "https://web.archive.org/web/20250705053100im_/https://pbs.twimg.com/media/GvEg3nQasAEZY-k?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gu_ppG-bsAAYreb?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gu_ppG-bsAAYreb?name=orig&format=jpg",
+      "timestamp": "20250705053239",
+      "archiveUrl": "https://web.archive.org/web/20250705053239im_/https://pbs.twimg.com/media/Gu_ppG-bsAAYreb?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvEiSL6XsAAkK8Y?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvEiSL6XsAAkK8Y?name=orig&format=jpg",
+      "timestamp": "20250705053644",
+      "archiveUrl": "https://web.archive.org/web/20250705053644im_/https://pbs.twimg.com/media/GvEiSL6XsAAkK8Y?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvEiSL_WcAA3FtK?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvEiSL_WcAA3FtK?name=orig&format=jpg",
+      "timestamp": "20250705053644",
+      "archiveUrl": "https://web.archive.org/web/20250705053644im_/https://pbs.twimg.com/media/GvEiSL_WcAA3FtK?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvEi5qLWYAA6qSA?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvEi5qLWYAA6qSA?name=orig&format=jpg",
+      "timestamp": "20250705053926",
+      "archiveUrl": "https://web.archive.org/web/20250705053926im_/https://pbs.twimg.com/media/GvEi5qLWYAA6qSA?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvEi5pna4AAWUvw?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvEi5pna4AAWUvw?name=orig&format=jpg",
+      "timestamp": "20250705053926",
+      "archiveUrl": "https://web.archive.org/web/20250705053926im_/https://pbs.twimg.com/media/GvEi5pna4AAWUvw?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvMamizacAE8r8q?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvMamizacAE8r8q?name=orig&format=jpg",
+      "timestamp": "20250706182518",
+      "archiveUrl": "https://web.archive.org/web/20250706182518im_/https://pbs.twimg.com/media/GvMamizacAE8r8q?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvjMgVvWgAAyJlM?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvjMgVvWgAAyJlM?name=orig&format=jpg",
+      "timestamp": "20250711183400",
+      "archiveUrl": "https://web.archive.org/web/20250711183400im_/https://pbs.twimg.com/media/GvjMgVvWgAAyJlM?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvjMgVwWYAA3X3z?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvjMgVwWYAA3X3z?name=orig&format=jpg",
+      "timestamp": "20250711183400",
+      "archiveUrl": "https://web.archive.org/web/20250711183400im_/https://pbs.twimg.com/media/GvjMgVwWYAA3X3z?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GvmxHitWkAAAo32?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GvmxHitWkAAAo32?name=orig&format=jpg",
+      "timestamp": "20250711210834",
+      "archiveUrl": "https://web.archive.org/web/20250711210834im_/https://pbs.twimg.com/media/GvmxHitWkAAAo32?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gvgnzd7akAEMfwi?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gvgnzd7akAEMfwi?name=orig&format=jpg",
+      "timestamp": "20250711210834",
+      "archiveUrl": "https://web.archive.org/web/20250711210834im_/https://pbs.twimg.com/media/Gvgnzd7akAEMfwi?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gv7E9TWWAAA6Zex?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gv7E9TWWAAA6Zex?name=orig&format=jpg",
+      "timestamp": "20250715194738",
+      "archiveUrl": "https://web.archive.org/web/20250715194738im_/https://pbs.twimg.com/media/Gv7E9TWWAAA6Zex?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gv1NUuoWMBsEB_M?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gv1NUuoWMBsEB_M?name=orig&format=jpg",
+      "timestamp": "20250715194958",
+      "archiveUrl": "https://web.archive.org/web/20250715194958im_/https://pbs.twimg.com/media/Gv1NUuoWMBsEB_M?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GwmvEuWbYAAPE3n?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GwmvEuWbYAAPE3n?name=orig&format=jpg",
+      "timestamp": "20250724071518",
+      "archiveUrl": "https://web.archive.org/web/20250724071518im_/https://pbs.twimg.com/media/GwmvEuWbYAAPE3n?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GwzfKSiacAAWVpl?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GwzfKSiacAAWVpl?name=orig&format=jpg",
+      "timestamp": "20250726184051",
+      "archiveUrl": "https://web.archive.org/web/20250726184051im_/https://pbs.twimg.com/media/GwzfKSiacAAWVpl?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GwzgJBjbsAA0n4T?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GwzgJBjbsAA0n4T?name=orig&format=jpg",
+      "timestamp": "20250726184508",
+      "archiveUrl": "https://web.archive.org/web/20250726184508im_/https://pbs.twimg.com/media/GwzgJBjbsAA0n4T?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GxV3B4rbYAANtV_?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GxV3B4rbYAANtV_?name=orig&format=jpg",
+      "timestamp": "20250802105213",
+      "archiveUrl": "https://web.archive.org/web/20250802105213im_/https://pbs.twimg.com/media/GxV3B4rbYAANtV_?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/GzqF9KgaMAAx5y5?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/GzqF9KgaMAAx5y5?name=orig&format=jpg",
+      "timestamp": "20250901041936",
+      "archiveUrl": "https://web.archive.org/web/20250901041936im_/https://pbs.twimg.com/media/GzqF9KgaMAAx5y5?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/Gz0fX1zaoAI4ige?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/Gz0fX1zaoAI4ige?name=orig&format=jpg",
+      "timestamp": "20250902060829",
+      "archiveUrl": "https://web.archive.org/web/20250902060829im_/https://pbs.twimg.com/media/Gz0fX1zaoAI4ige?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0BPccybQAAtqXi?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0BPccybQAAtqXi?name=orig&format=jpg",
+      "timestamp": "20250904173357",
+      "archiveUrl": "https://web.archive.org/web/20250904173357im_/https://pbs.twimg.com/media/G0BPccybQAAtqXi?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0PNEdJawAAE4SI?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0PNEdJawAAE4SI?name=orig&format=jpg",
+      "timestamp": "20250907103815",
+      "archiveUrl": "https://web.archive.org/web/20250907103815im_/https://pbs.twimg.com/media/G0PNEdJawAAE4SI?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0ZM4M4bsAEG9Uq?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0ZM4M4bsAEG9Uq?name=orig&format=jpg",
+      "timestamp": "20250910130535",
+      "archiveUrl": "https://web.archive.org/web/20250910130535im_/https://pbs.twimg.com/media/G0ZM4M4bsAEG9Uq?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0fa7d9bkAItNp3?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0fa7d9bkAItNp3?name=orig&format=jpg",
+      "timestamp": "20250910141247",
+      "archiveUrl": "https://web.archive.org/web/20250910141247im_/https://pbs.twimg.com/media/G0fa7d9bkAItNp3?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0d6T3fagAA4y5t?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0d6T3fagAA4y5t?name=orig&format=jpg",
+      "timestamp": "20250910151909",
+      "archiveUrl": "https://web.archive.org/web/20250910151909im_/https://pbs.twimg.com/media/G0d6T3fagAA4y5t?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0gNGIRacAAu6v6?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0gNGIRacAAu6v6?name=orig&format=jpg",
+      "timestamp": "20250910175155",
+      "archiveUrl": "https://web.archive.org/web/20250910175155im_/https://pbs.twimg.com/media/G0gNGIRacAAu6v6?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0f5z0casAEQcCg?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0f5z0casAEQcCg?name=orig&format=jpg",
+      "timestamp": "20250910192526",
+      "archiveUrl": "https://web.archive.org/web/20250910192526im_/https://pbs.twimg.com/media/G0f5z0casAEQcCg?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0ikFERaQAAmvLR?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0ikFERaQAAmvLR?name=orig&format=jpg",
+      "timestamp": "20250911045134",
+      "archiveUrl": "https://web.archive.org/web/20250911045134im_/https://pbs.twimg.com/media/G0ikFERaQAAmvLR?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0qnVc7bcAEiemS?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0qnVc7bcAEiemS?name=orig&format=jpg",
+      "timestamp": "20250912182245",
+      "archiveUrl": "https://web.archive.org/web/20250912182245im_/https://pbs.twimg.com/media/G0qnVc7bcAEiemS?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0u8p2TbcAYVWZJ?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0u8p2TbcAYVWZJ?name=orig&format=jpg",
+      "timestamp": "20250913143424",
+      "archiveUrl": "https://web.archive.org/web/20250913143424im_/https://pbs.twimg.com/media/G0u8p2TbcAYVWZJ?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0u8p2QbcAQQwXS?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0u8p2QbcAQQwXS?name=orig&format=jpg",
+      "timestamp": "20250913143424",
+      "archiveUrl": "https://web.archive.org/web/20250913143424im_/https://pbs.twimg.com/media/G0u8p2QbcAQQwXS?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G0u9Rp4aYAM0y61?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G0u9Rp4aYAM0y61?name=orig&format=jpg",
+      "timestamp": "20250913143707",
+      "archiveUrl": "https://web.archive.org/web/20250913143707im_/https://pbs.twimg.com/media/G0u9Rp4aYAM0y61?name=orig&format=jpg"
+    },
+    "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/1280x720/-xCoOyqVdDknKuzx.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/1280x720/-xCoOyqVdDknKuzx.mp4",
+      "timestamp": "20250914062318",
+      "archiveUrl": "https://web.archive.org/web/20250914062318if_/https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/1280x720/-xCoOyqVdDknKuzx.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/640x360/f4TCehsXHNsUQtZc.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/640x360/f4TCehsXHNsUQtZc.mp4",
+      "timestamp": "20250914062318",
+      "archiveUrl": "https://web.archive.org/web/20250914062318if_/https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/640x360/f4TCehsXHNsUQtZc.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/1920x1080/CE4i8tjE-JgCBkZ_.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/1920x1080/CE4i8tjE-JgCBkZ_.mp4",
+      "timestamp": "20250914062318",
+      "archiveUrl": "https://web.archive.org/web/20250914062318if_/https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/1920x1080/CE4i8tjE-JgCBkZ_.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/480x270/u5FGaQm4KCe3xXFZ.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/480x270/u5FGaQm4KCe3xXFZ.mp4",
+      "timestamp": "20250914062318",
+      "archiveUrl": "https://web.archive.org/web/20250914062318if_/https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/480x270/u5FGaQm4KCe3xXFZ.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/3840x2160/y6EfISCPNgMbSeh1.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/3840x2160/y6EfISCPNgMbSeh1.mp4",
+      "timestamp": "20250914062318",
+      "archiveUrl": "https://web.archive.org/web/20250914062318if_/https://video.twimg.com/amplify_video/1965401110858153984/vid/avc1/3840x2160/y6EfISCPNgMbSeh1.mp4"
+    },
+    "https://pbs.twimg.com/media/G08mGVLa0AAqp_8?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G08mGVLa0AAqp_8?name=orig&format=jpg",
+      "timestamp": "20250916061031",
+      "archiveUrl": "https://web.archive.org/web/20250916061031im_/https://pbs.twimg.com/media/G08mGVLa0AAqp_8?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G1Ir7_rbQAAlgeG?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G1Ir7_rbQAAlgeG?name=orig&format=jpg",
+      "timestamp": "20250918143129",
+      "archiveUrl": "https://web.archive.org/web/20250918143129im_/https://pbs.twimg.com/media/G1Ir7_rbQAAlgeG?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G1OpavOaQAAVuFO?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G1OpavOaQAAVuFO?name=orig&format=jpg",
+      "timestamp": "20250919181811",
+      "archiveUrl": "https://web.archive.org/web/20250919181811im_/https://pbs.twimg.com/media/G1OpavOaQAAVuFO?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G1LF2ymW8AAmQTD?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G1LF2ymW8AAmQTD?name=orig&format=jpg",
+      "timestamp": "20250919181811",
+      "archiveUrl": "https://web.archive.org/web/20250919181811im_/https://pbs.twimg.com/media/G1LF2ymW8AAmQTD?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G112oKxb0AIvHTi?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G112oKxb0AIvHTi?name=orig&format=jpg",
+      "timestamp": "20250928200341",
+      "archiveUrl": "https://web.archive.org/web/20250928200341im_/https://pbs.twimg.com/media/G112oKxb0AIvHTi?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2Bbpu7acAAa9db?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2Bbpu7acAAa9db?name=orig&format=jpg",
+      "timestamp": "20250930144250",
+      "archiveUrl": "https://web.archive.org/web/20250930144250im_/https://pbs.twimg.com/media/G2Bbpu7acAAa9db?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2Bbr8QbEAAAzmB?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2Bbr8QbEAAAzmB?name=orig&format=jpg",
+      "timestamp": "20250930144250",
+      "archiveUrl": "https://web.archive.org/web/20250930144250im_/https://pbs.twimg.com/media/G2Bbr8QbEAAAzmB?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2Bbsk5a0AAdRoI?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2Bbsk5a0AAdRoI?name=orig&format=jpg",
+      "timestamp": "20250930144250",
+      "archiveUrl": "https://web.archive.org/web/20250930144250im_/https://pbs.twimg.com/media/G2Bbsk5a0AAdRoI?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2Bbt0eaAAAaQFH?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2Bbt0eaAAAaQFH?name=orig&format=jpg",
+      "timestamp": "20250930144250",
+      "archiveUrl": "https://web.archive.org/web/20250930144250im_/https://pbs.twimg.com/media/G2Bbt0eaAAAaQFH?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2G-p3CbwAAobqT?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2G-p3CbwAAobqT?name=orig&format=jpg",
+      "timestamp": "20251001190211",
+      "archiveUrl": "https://web.archive.org/web/20251001190211im_/https://pbs.twimg.com/media/G2G-p3CbwAAobqT?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2WqsLLbMAIf_1Y?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2WqsLLbMAIf_1Y?name=orig&format=jpg",
+      "timestamp": "20251003175624",
+      "archiveUrl": "https://web.archive.org/web/20251003175624im_/https://pbs.twimg.com/media/G2WqsLLbMAIf_1Y?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2W8BzsbMAEpXUL?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2W8BzsbMAEpXUL?name=orig&format=jpg",
+      "timestamp": "20251003191209",
+      "archiveUrl": "https://web.archive.org/web/20251003191209im_/https://pbs.twimg.com/media/G2W8BzsbMAEpXUL?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2QalvBXwAAeguc?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2QalvBXwAAeguc?name=orig&format=jpg",
+      "timestamp": "20251003191209",
+      "archiveUrl": "https://web.archive.org/web/20251003191209im_/https://pbs.twimg.com/media/G2QalvBXwAAeguc?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2QalvDW8AA-qk4?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2QalvDW8AA-qk4?name=orig&format=jpg",
+      "timestamp": "20251003191209",
+      "archiveUrl": "https://web.archive.org/web/20251003191209im_/https://pbs.twimg.com/media/G2QalvDW8AA-qk4?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2QalvIWUAAI7Pm?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2QalvIWUAAI7Pm?name=orig&format=jpg",
+      "timestamp": "20251003191209",
+      "archiveUrl": "https://web.archive.org/web/20251003191209im_/https://pbs.twimg.com/media/G2QalvIWUAAI7Pm?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G2W8IU1aQAAhEyT?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G2W8IU1aQAAhEyT?name=orig&format=jpg",
+      "timestamp": "20251003191236",
+      "archiveUrl": "https://web.archive.org/web/20251003191236im_/https://pbs.twimg.com/media/G2W8IU1aQAAhEyT?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G287E4ebwAA8Wiv?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G287E4ebwAA8Wiv?name=orig&format=jpg",
+      "timestamp": "20251011041335",
+      "archiveUrl": "https://web.archive.org/web/20251011041335im_/https://pbs.twimg.com/media/G287E4ebwAA8Wiv?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G24x65pXUAA5aZ8?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G24x65pXUAA5aZ8?name=orig&format=jpg",
+      "timestamp": "20251012064652",
+      "archiveUrl": "https://web.archive.org/web/20251012064652im_/https://pbs.twimg.com/media/G24x65pXUAA5aZ8?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3HPXCrXMAAAiyA?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3HPXCrXMAAAiyA?name=orig&format=jpg",
+      "timestamp": "20251013205321",
+      "archiveUrl": "https://web.archive.org/web/20251013205321im_/https://pbs.twimg.com/media/G3HPXCrXMAAAiyA?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3QK2T5a0AAEmbE?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3QK2T5a0AAEmbE?name=orig&format=jpg",
+      "timestamp": "20251014215515",
+      "archiveUrl": "https://web.archive.org/web/20251014215515im_/https://pbs.twimg.com/media/G3QK2T5a0AAEmbE?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3eAwNOW8AAry2B?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3eAwNOW8AAry2B?name=orig&format=jpg",
+      "timestamp": "20251017142555",
+      "archiveUrl": "https://web.archive.org/web/20251017142555im_/https://pbs.twimg.com/media/G3eAwNOW8AAry2B?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3eAwNOWkAAHxcz?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3eAwNOWkAAHxcz?name=orig&format=jpg",
+      "timestamp": "20251017142555",
+      "archiveUrl": "https://web.archive.org/web/20251017142555im_/https://pbs.twimg.com/media/G3eAwNOWkAAHxcz?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3eAwNLWYAAKW4E?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3eAwNLWYAAKW4E?name=orig&format=jpg",
+      "timestamp": "20251017142555",
+      "archiveUrl": "https://web.archive.org/web/20251017142555im_/https://pbs.twimg.com/media/G3eAwNLWYAAKW4E?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3d0dYXXsAA3DN_?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3d0dYXXsAA3DN_?name=orig&format=jpg",
+      "timestamp": "20251017191234",
+      "archiveUrl": "https://web.archive.org/web/20251017191234im_/https://pbs.twimg.com/media/G3d0dYXXsAA3DN_?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3XA1Y7bEAEnUU5?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3XA1Y7bEAEnUU5?name=orig&format=jpg",
+      "timestamp": "20251017191646",
+      "archiveUrl": "https://web.archive.org/web/20251017191646im_/https://pbs.twimg.com/media/G3XA1Y7bEAEnUU5?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G3uOIVvWoAApZqW?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G3uOIVvWoAApZqW?name=orig&format=jpg",
+      "timestamp": "20251021024028",
+      "archiveUrl": "https://web.archive.org/web/20251021024028im_/https://pbs.twimg.com/media/G3uOIVvWoAApZqW?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G39VI3-WYAI8jYn?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G39VI3-WYAI8jYn?name=orig&format=jpg",
+      "timestamp": "20251023162308",
+      "archiveUrl": "https://web.archive.org/web/20251023162308im_/https://pbs.twimg.com/media/G39VI3-WYAI8jYn?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4BmAdTWQAAGYc9?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4BmAdTWQAAGYc9?name=orig&format=jpg",
+      "timestamp": "20251024121519",
+      "archiveUrl": "https://web.archive.org/web/20251024121519im_/https://pbs.twimg.com/media/G4BmAdTWQAAGYc9?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4bA2OBaUAASPIt?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4bA2OBaUAASPIt?name=orig&format=jpg",
+      "timestamp": "20251029104305",
+      "archiveUrl": "https://web.archive.org/web/20251029104305im_/https://pbs.twimg.com/media/G4bA2OBaUAASPIt?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4bBhXsakAA5ejM?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4bBhXsakAA5ejM?name=orig&format=jpg",
+      "timestamp": "20251029104602",
+      "archiveUrl": "https://web.archive.org/web/20251029104602im_/https://pbs.twimg.com/media/G4bBhXsakAA5ejM?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4bBhXqasAAtHdX?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4bBhXqasAAtHdX?name=orig&format=jpg",
+      "timestamp": "20251029104602",
+      "archiveUrl": "https://web.archive.org/web/20251029104602im_/https://pbs.twimg.com/media/G4bBhXqasAAtHdX?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4jBEAya8AoqzGp?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4jBEAya8AoqzGp?name=orig&format=jpg",
+      "timestamp": "20251031000059",
+      "archiveUrl": "https://web.archive.org/web/20251031000059im_/https://pbs.twimg.com/media/G4jBEAya8AoqzGp?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4mnlm9bQAMM9lJ?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4mnlm9bQAMM9lJ?name=orig&format=jpg",
+      "timestamp": "20251031164811",
+      "archiveUrl": "https://web.archive.org/web/20251031164811im_/https://pbs.twimg.com/media/G4mnlm9bQAMM9lJ?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G4w9u7BaUAAlk_z?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G4w9u7BaUAAlk_z?name=orig&format=jpg",
+      "timestamp": "20251102170108",
+      "archiveUrl": "https://web.archive.org/web/20251102170108im_/https://pbs.twimg.com/media/G4w9u7BaUAAlk_z?name=orig&format=jpg"
+    },
+    "https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/568x270/rHyRRpA_tyJqk2bT.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/568x270/rHyRRpA_tyJqk2bT.mp4",
+      "timestamp": "20251102170737",
+      "archiveUrl": "https://web.archive.org/web/20251102170737if_/https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/568x270/rHyRRpA_tyJqk2bT.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/756x360/1qtLhmHjZ41Bj2Ns.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/756x360/1qtLhmHjZ41Bj2Ns.mp4",
+      "timestamp": "20251102170737",
+      "archiveUrl": "https://web.archive.org/web/20251102170737if_/https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/756x360/1qtLhmHjZ41Bj2Ns.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/1280x608/YDduurfH4cjBy6Jy.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/1280x608/YDduurfH4cjBy6Jy.mp4",
+      "timestamp": "20251102170737",
+      "archiveUrl": "https://web.archive.org/web/20251102170737if_/https://video.twimg.com/amplify_video/1985021622626258945/vid/avc1/1280x608/YDduurfH4cjBy6Jy.mp4"
+    },
+    "https://pbs.twimg.com/media/G41Xk9jaYAAPVCL?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G41Xk9jaYAAPVCL?name=orig&format=jpg",
+      "timestamp": "20251103133232",
+      "archiveUrl": "https://web.archive.org/web/20251103133232im_/https://pbs.twimg.com/media/G41Xk9jaYAAPVCL?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G471VECW4AAwtU7?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G471VECW4AAwtU7?name=orig&format=jpg",
+      "timestamp": "20251105150131",
+      "archiveUrl": "https://web.archive.org/web/20251105150131im_/https://pbs.twimg.com/media/G471VECW4AAwtU7?name=orig&format=jpg"
+    },
+    "https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/320x568/FYyzmJ1NiRCjLMbm.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/320x568/FYyzmJ1NiRCjLMbm.mp4",
+      "timestamp": "20251110223426",
+      "archiveUrl": "https://web.archive.org/web/20251110223426if_/https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/320x568/FYyzmJ1NiRCjLMbm.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/480x852/WCffaeV_A_ujQUG4.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/480x852/WCffaeV_A_ujQUG4.mp4",
+      "timestamp": "20251110223426",
+      "archiveUrl": "https://web.archive.org/web/20251110223426if_/https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/480x852/WCffaeV_A_ujQUG4.mp4"
+    },
+    "https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/720x1280/0ZdVQyvVBUE23nFV.mp4": {
+      "original": "https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/720x1280/0ZdVQyvVBUE23nFV.mp4",
+      "timestamp": "20251110223426",
+      "archiveUrl": "https://web.archive.org/web/20251110223426if_/https://video.twimg.com/amplify_video/1987616607502209024/vid/avc1/720x1280/0ZdVQyvVBUE23nFV.mp4"
+    },
+    "https://pbs.twimg.com/media/G5k0tIkacAQQGvM?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G5k0tIkacAQQGvM?name=orig&format=jpg",
+      "timestamp": "20251112184156",
+      "archiveUrl": "https://web.archive.org/web/20251112184156im_/https://pbs.twimg.com/media/G5k0tIkacAQQGvM?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G564YKvXsAAkjRp?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G564YKvXsAAkjRp?name=orig&format=jpg",
+      "timestamp": "20251117170314",
+      "archiveUrl": "https://web.archive.org/web/20251117170314im_/https://pbs.twimg.com/media/G564YKvXsAAkjRp?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G6aMnfdbsAAyjtP?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G6aMnfdbsAAyjtP?name=orig&format=jpg",
+      "timestamp": "20251123090838",
+      "archiveUrl": "https://web.archive.org/web/20251123090838im_/https://pbs.twimg.com/media/G6aMnfdbsAAyjtP?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G6RbBZ4aUAAXGxI?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G6RbBZ4aUAAXGxI?name=orig&format=jpg",
+      "timestamp": "20251128135421",
+      "archiveUrl": "https://web.archive.org/web/20251128135421im_/https://pbs.twimg.com/media/G6RbBZ4aUAAXGxI?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G7Anr37bEAAVW_r?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G7Anr37bEAAVW_r?name=orig&format=jpg",
+      "timestamp": "20251130143007",
+      "archiveUrl": "https://web.archive.org/web/20251130143007im_/https://pbs.twimg.com/media/G7Anr37bEAAVW_r?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/ext_tw_video_thumb/1966392566997520384/pu/img/ON_2yGVZZo6Bbik_.jpg": {
+      "original": "https://pbs.twimg.com/ext_tw_video_thumb/1966392566997520384/pu/img/ON_2yGVZZo6Bbik_.jpg",
+      "timestamp": "20251204193647",
+      "archiveUrl": "https://web.archive.org/web/20251204193647if_/https://pbs.twimg.com/ext_tw_video_thumb/1966392566997520384/pu/img/ON_2yGVZZo6Bbik_.jpg"
+    },
+    "https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/556x270/nDSIeAhcjBuCMTOM.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/556x270/nDSIeAhcjBuCMTOM.mp4",
+      "timestamp": "20251204193647",
+      "archiveUrl": "https://web.archive.org/web/20251204193647if_/https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/556x270/nDSIeAhcjBuCMTOM.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/742x360/gRysaxIw9n07vZDY.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/742x360/gRysaxIw9n07vZDY.mp4",
+      "timestamp": "20251204193647",
+      "archiveUrl": "https://web.archive.org/web/20251204193647if_/https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/742x360/gRysaxIw9n07vZDY.mp4"
+    },
+    "https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/1280x620/qZQNbKGcXfRdHG7s.mp4": {
+      "original": "https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/1280x620/qZQNbKGcXfRdHG7s.mp4",
+      "timestamp": "20251204193647",
+      "archiveUrl": "https://web.archive.org/web/20251204193647if_/https://video.twimg.com/ext_tw_video/1966392566997520384/pu/vid/avc1/1280x620/qZQNbKGcXfRdHG7s.mp4"
+    },
+    "https://pbs.twimg.com/media/G9QEAVrbgAAOQ-e?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G9QEAVrbgAAOQ-e?name=orig&format=jpg",
+      "timestamp": "20251228105932",
+      "archiveUrl": "https://web.archive.org/web/20251228105932im_/https://pbs.twimg.com/media/G9QEAVrbgAAOQ-e?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G9guvSXbsAAeGYa?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G9guvSXbsAAeGYa?name=orig&format=jpg",
+      "timestamp": "20251231164011",
+      "archiveUrl": "https://web.archive.org/web/20251231164011im_/https://pbs.twimg.com/media/G9guvSXbsAAeGYa?name=orig&format=jpg"
+    },
+    "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/1920x1080/T_IlhIUAeHj3m921.mp4": {
+      "original": "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/1920x1080/T_IlhIUAeHj3m921.mp4",
+      "timestamp": "20260105201307",
+      "archiveUrl": "https://web.archive.org/web/20260105201307if_/https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/1920x1080/T_IlhIUAeHj3m921.mp4"
+    },
+    "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/640x360/FCvqU71R9rzhCVqA.mp4": {
+      "original": "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/640x360/FCvqU71R9rzhCVqA.mp4",
+      "timestamp": "20260105201307",
+      "archiveUrl": "https://web.archive.org/web/20260105201307if_/https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/640x360/FCvqU71R9rzhCVqA.mp4"
+    },
+    "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/3840x2160/ev3ebOrZyIol-7B8.mp4": {
+      "original": "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/3840x2160/ev3ebOrZyIol-7B8.mp4",
+      "timestamp": "20260105201307",
+      "archiveUrl": "https://web.archive.org/web/20260105201307if_/https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/3840x2160/ev3ebOrZyIol-7B8.mp4"
+    },
+    "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/480x270/1AIOIPEljbrn2mj_.mp4": {
+      "original": "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/480x270/1AIOIPEljbrn2mj_.mp4",
+      "timestamp": "20260105201307",
+      "archiveUrl": "https://web.archive.org/web/20260105201307if_/https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/480x270/1AIOIPEljbrn2mj_.mp4"
+    },
+    "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/1280x720/vS6b3wsEKsf-bdh-.mp4": {
+      "original": "https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/1280x720/vS6b3wsEKsf-bdh-.mp4",
+      "timestamp": "20260105201307",
+      "archiveUrl": "https://web.archive.org/web/20260105201307if_/https://video.twimg.com/amplify_video/2003482704499937281/vid/avc1/1280x720/vS6b3wsEKsf-bdh-.mp4"
+    },
+    "https://pbs.twimg.com/media/G97xBurbcAELF0A?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G97xBurbcAELF0A?name=orig&format=jpg",
+      "timestamp": "20260105223955",
+      "archiveUrl": "https://web.archive.org/web/20260105223955im_/https://pbs.twimg.com/media/G97xBurbcAELF0A?name=orig&format=jpg"
+    },
+    "https://pbs.twimg.com/media/G-DqPfCaUAASeYU?name=orig&format=jpg": {
+      "original": "https://pbs.twimg.com/media/G-DqPfCaUAASeYU?name=orig&format=jpg",
+      "timestamp": "20260107112715",
+      "archiveUrl": "https://web.archive.org/web/20260107112715im_/https://pbs.twimg.com/media/G-DqPfCaUAASeYU?name=orig&format=jpg"
+    }
+  }
+}
